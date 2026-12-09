@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dra. Joyce · Neurologia adulto e infantil</title>
+<meta name="description" content="Consultas de neurologia para adultos e crianças: enxaqueca, tontura, sono, memória, autismo, TDAH e desenvolvimento. Agende sua consulta.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf8f4; --ink:#22313a; --muted:#5d6b73; --brand:#2f6f73; --brand-d:#245457;
+  --soft:#e8f1ef; --peach:#f6e6dc; --lilac:#ece8f5; --line:#e6e0d8; --r:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;letter-spacing:-.01em}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--brand);color:#fff;text-decoration:none;font-weight:600;padding:15px 26px;border-radius:999px;transition:.2s;box-shadow:0 8px 24px -10px rgba(47,111,115,.7)}
+.btn:hover{background:var(--brand-d);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--brand);box-shadow:none;border:1.5px solid var(--brand)}
+.btn svg{width:20px;height:20px}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:rgba(251,248,244,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Fraunces,serif;font-size:21px;font-weight:600;text-decoration:none}
+.logo .mark{width:36px;height:36px;border-radius:50%;background:var(--soft);display:grid;place-items:center}
+.logo small{display:block;font-family:Inter,sans-serif;font-size:12px;font-weight:500;color:var(--muted);letter-spacing:.02em}
+.nav ul{display:flex;gap:28px;list-style:none;font-size:15px;font-weight:500}
+.nav ul a{text-decoration:none;color:var(--muted)}
+.nav ul a:hover{color:var(--brand)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{padding:72px 0 64px}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.tag{display:inline-block;background:var(--soft);color:var(--brand-d);font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px;margin-bottom:20px}
+.hero h1{font-size:clamp(36px,5vw,56px);margin-bottom:20px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:19px;color:var(--muted);max-width:540px;margin-bottom:30px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+.trust{display:flex;gap:26px;margin-top:34px;flex-wrap:wrap;font-size:15px;color:var(--muted)}
+.trust span{display:flex;align-items:center;gap:8px}
+.trust svg{width:18px;height:18px;color:var(--brand)}
+.portrait{position:relative;aspect-ratio:4/5;border-radius:200px 200px var(--r) var(--r);background:linear-gradient(160deg,#cfe3df 0%,#e9d9ce 100%);overflow:hidden;display:grid;place-items:center}
+.portrait svg.art{width:78%;opacity:.9}
+.portrait .card{position:absolute;left:-18px;bottom:28px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 18px 40px -18px rgba(34,49,58,.35);display:flex;gap:12px;align-items:center;font-size:14px}
+.portrait .card b{display:block;font-size:15px}
+.dot{width:10px;height:10px;border-radius:50%;background:#3bb273;box-shadow:0 0 0 4px #dff3e7}
+
+/* seções */
+section{padding:84px 0}
+.kicker{color:var(--brand);font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
+.sec-h{max-width:640px;margin-bottom:44px}
+.sec-h h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:14px}
+.sec-h p{color:var(--muted)}
+
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.about p+p{margin-top:16px}
+.facts{display:grid;gap:14px}
+.fact{display:flex;gap:16px;padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--bg)}
+.fact .ic{flex:none;width:44px;height:44px;border-radius:12px;background:var(--soft);display:grid;place-items:center;color:var(--brand)}
+.fact .ic svg{width:22px;height:22px}
+.fact b{display:block;margin-bottom:2px}
+.fact span{color:var(--muted);font-size:15px}
+
+.areas .two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.area{border-radius:var(--r);padding:38px 34px}
+.area.adult{background:var(--soft)}
+.area.kids{background:var(--peach)}
+.area h3{font-size:28px;margin-bottom:8px}
+.area > p{color:var(--muted);margin-bottom:24px}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chip{background:rgba(255,255,255,.75);border-radius:14px;padding:14px 16px}
+.chip b{display:block;font-size:16px}
+.chip span{font-size:14px;color:var(--muted);line-height:1.45;display:block;margin-top:2px}
+
+.how{background:var(--lilac)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:s}
+.step{background:#fff;border-radius:var(--r);padding:30px;position:relative}
+.step:before{counter-increment:s;content:counter(s);font-family:Fraunces,serif;font-size:22px;font-weight:600;width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;margin-bottom:18px}
+.step h3{font-size:21px;margin-bottom:8px}
+.step p{color:var(--muted);font-size:15.5px}
+
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 24px;margin-bottom:12px}
+.faq summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font-size:22px;color:var(--brand);line-height:1}
+.faq details[open] summary:after{content:"–"}
+.faq details p{color:var(--muted);margin-top:12px}
+.faq .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+
+.cta{padding:0 0 84px}
+.cta .box{background:var(--brand);color:#fff;border-radius:28px;padding:56px;display:grid;grid-template-columns:1.3fr .7fr;gap:32px;align-items:center;position:relative;overflow:hidden}
+.cta .box:after{content:"";position:absolute;right:-80px;top:-80px;width:280px;height:280px;border-radius:50%;background:rgba(255,255,255,.07)}
+.cta h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:12px}
+.cta p{opacity:.85}
+.cta .btn{background:#fff;color:var(--brand-d);justify-self:end;position:relative;z-index:1}
+.cta .btn:hover{background:#f1f7f6}
+
+footer{border-top:1px solid var(--line);padding:34px 0;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+
+.float{position:fixed;right:18px;bottom:18px;z-index:30;display:none}
+
+@media (max-width:900px){
+  .nav ul{display:none}
+  .hero{padding:40px 0 48px}
+  .hero .grid,.about .grid,.areas .two,.faq .grid,.cta .box{grid-template-columns:1fr}
+  .portrait{max-width:360px;margin:0 auto;width:100%}
+  .portrait .card{left:12px}
+  .steps{grid-template-columns:1fr}
+  section{padding:60px 0}
+  .area{padding:28px 22px}
+  .cta .box{padding:36px 26px}
+  .cta .btn{justify-self:start}
+  .float{display:block}
+  .nav .btn{display:none}
+}
+@media (max-width:480px){
+  body{font-size:16px}
+  .chips{grid-template-columns:1fr}
+  .hero .ctas .btn{width:100%;justify-content:center}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo">
+      <span class="mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2f6f73" stroke-width="1.8" stroke-linecap="round"><path d="M9.5 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 3 3h1V4z"/><path d="M14.5 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-3 3h-1V4z"/></svg></span>
+      <span>Dra. Joyce<small>Neurologia adulto e infantil</small></span>
+    </a>
+    <ul>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#adultos">Adultos</a></li>
+      <li><a href="#criancas">Crianças</a></li>
+      <li><a href="#como">Como funciona</a></li>
+      <li><a href="#duvidas">Dúvidas</a></li>
+    </ul>
+    <a href="#agendar" class="btn">Agendar consulta</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap grid">
+    <div>
+      <span class="tag">Consultas para adultos e crianças</span>
+      <h1>Cuidado neurológico com <em>escuta</em>, tempo e clareza.</h1>
+      <p class="lead">Da enxaqueca que não passa às dúvidas sobre o desenvolvimento do seu filho: uma avaliação cuidadosa, explicada com calma, para você sair da consulta sabendo o próximo passo.</p>
+      <div class="ctas">
+        <a href="#agendar" class="btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>Agendar minha consulta</a>
+        <a href="#adultos" class="btn ghost">Ver o que eu atendo</a>
+      </div>
+      <div class="trust">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Consulta sem pressa</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Orientação para a família</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Presencial e online</span>
+      </div>
+    </div>
+    <div class="portrait" aria-hidden="true">
+      <svg class="art" viewBox="0 0 200 200" fill="none" stroke="#2f6f73" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M78 40c-14 0-24 10-24 22-12 3-19 13-19 25 0 8 4 15 10 19-4 6-5 14-1 21 4 8 12 12 21 12 2 11 12 19 24 19 7 0 13-3 17-8V48c-5-5-12-8-19-8z" fill="#ffffff" fill-opacity=".55"/>
+        <path d="M122 40c14 0 24 10 24 22 12 3 19 13 19 25 0 8-4 15-10 19 4 6 5 14 1 21-4 8-12 12-21 12-2 11-12 19-24 19-7 0-13-3-17-8V48c5-5 12-8 19-8z" fill="#ffffff" fill-opacity=".35"/>
+        <path d="M70 76c8 0 12 6 12 12M66 112c6-4 14-3 18 3M130 76c-8 0-12 6-12 12M134 112c-6-4-14-3-18 3"/>
+        <circle cx="100" cy="100" r="3.5" fill="#2f6f73"/>
+      </svg>
+      <div class="card"><span class="dot"></span><div><b>Agenda aberta</b>novos pacientes</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="sobre">
+  <div class="wrap grid">
+    <div class="sec-h" style="margin-bottom:0">
+      <p class="kicker">Sobre mim</p>
+      <h2>Prazer, sou a Dra. Joyce.</h2>
+      <p>Sou médica e atendo adultos e crianças com queixas neurológicas e do neurodesenvolvimento. Acredito que um bom diagnóstico começa por ouvir a história inteira — e que todo paciente merece entender o que está acontecendo com ele.</p>
+      <p>Na consulta, investigo com cuidado, explico cada etapa em linguagem simples e construo junto com você (ou com a sua família) um plano de cuidado possível para a sua rotina.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b>Consulta com tempo</b><span>Avaliação completa, sem correria, com espaço para todas as suas dúvidas.</span></div></div>
+      <div class="fact"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M21 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div><div><b>Família junto</b><span>Pais, cuidadores e escola recebem orientações claras sobre o que fazer.</span></div></div>
+      <div class="fact"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><div><b>Presencial ou online</b><span>Escolha o formato que funciona melhor para você.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="adultos">
+  <div class="wrap">
+    <div class="sec-h">
+      <p class="kicker">O que eu atendo</p>
+      <h2>Do adulto à criança, cada fase com o cuidado certo.</h2>
+      <p>Algumas das queixas mais comuns que chegam ao consultório. Se a sua não estiver aqui, fale comigo mesmo assim.</p>
+    </div>
+    <div class="two">
+      <div class="area adult">
+        <h3>Adultos</h3>
+        <p>Sintomas que atrapalham o dia a dia e merecem investigação.</p>
+        <div class="chips">
+          <div class="chip"><b>Enxaqueca</b><span>Dores de cabeça frequentes ou que não melhoram.</span></div>
+          <div class="chip"><b>Tontura</b><span>Vertigem, desequilíbrio e sensação de desmaio.</span></div>
+          <div class="chip"><b>Convulsões</b><span>Crises, epilepsia e acompanhamento do tratamento.</span></div>
+          <div class="chip"><b>Memória</b><span>Esquecimentos, dificuldade de concentração.</span></div>
+          <div class="chip"><b>Tremores</b><span>Tremor nas mãos, no corpo ou na voz.</span></div>
+          <div class="chip"><b>Sono</b><span>Insônia, sono que não descansa, sonolência.</span></div>
+        </div>
+      </div>
+      <div class="area kids" id="criancas">
+        <h3>Crianças e adolescentes</h3>
+        <p>Avaliação do neurodesenvolvimento com orientação para a família.</p>
+        <div class="chips">
+          <div class="chip"><b>Autismo (TEA)</b><span>Avaliação, diagnóstico e acompanhamento.</span></div>
+          <div class="chip"><b>TDAH</b><span>Desatenção, agitação e impulsividade.</span></div>
+          <div class="chip"><b>Desenvolvimento</b><span>Marcos motores e cognitivos fora do esperado.</span></div>
+          <div class="chip"><b>Linguagem</b><span>Atraso na fala e dificuldades de comunicação.</span></div>
+          <div class="chip"><b>TOD</b><span>Comportamento desafiador e opositor.</span></div>
+          <div class="chip"><b>Escola</b><span>Relatórios e orientação para professores.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="como">
+  <div class="wrap">
+    <div class="sec-h">
+      <p class="kicker">Como funciona</p>
+      <h2>Agendar é simples.</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Você agenda</h3><p>Clique em “Agendar consulta” e escolha o melhor dia e horário, presencial ou online.</p></div>
+      <div class="step"><h3>Primeira consulta</h3><p>Ouço sua história com calma, faço o exame e explico o que pode estar acontecendo.</p></div>
+      <div class="step"><h3>Plano de cuidado</h3><p>Você sai com os próximos passos claros: exames, tratamento e acompanhamento.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="duvidas">
+  <div class="wrap grid">
+    <div class="sec-h">
+      <p class="kicker">Dúvidas frequentes</p>
+      <h2>Antes de agendar</h2>
+      <p>Não encontrou sua pergunta? Fale com a equipe pelo botão de agendamento.</p>
+    </div>
+    <div>
+      <details open><summary>Atende presencial e online?</summary><p>Sim. A primeira consulta pode ser presencial ou por teleconsulta, conforme o caso. Na teleconsulta, você recebe o link por mensagem.</p></details>
+      <details><summary>Preciso levar algum exame?</summary><p>Traga exames e relatórios anteriores, se tiver, e a lista dos remédios que usa. Para crianças, relatórios da escola e de terapeutas ajudam muito.</p></details>
+      <details><summary>Com que idade a criança pode ser avaliada?</summary><p>Desde os primeiros meses de vida. Quanto mais cedo a família busca orientação sobre o desenvolvimento, melhor.</p></details>
+      <details><summary>Aceita convênio?</summary><p>Informe-se sobre valores e convênios no momento do agendamento.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="agendar">
+  <div class="wrap">
+    <div class="box">
+      <div>
+        <h2>Vamos cuidar disso juntos?</h2>
+        <p>Agende sua consulta. A resposta chega rápido e você escolhe o horário que cabe na sua rotina.</p>
+      </div>
+      <a href="#agendar" class="btn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.2 1.4z"/></svg>Agendar pelo WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Dra. Joyce · Neurologia adulto e infantil · CRM/RQE</span>
+    <span>As informações deste site não substituem uma consulta médica.</span>
+  </div>
+</footer>
+
+<a href="#agendar" class="btn float">Agendar consulta</a>
+</body>
+</html>
