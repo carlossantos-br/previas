@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Prévia — Site profissional de saúde</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+<style>
+:root{--c:#1f6f8b;--c2:#e8f3f6;--ink:#15232b;--mut:#5b6b74;--bg:#fbfcfc;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,92%);margin:0 auto}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;letter-spacing:-.01em}
+.btn{display:inline-flex;align-items:center;gap:.5em;padding:.9em 1.4em;border-radius:999px;font-weight:600;font-size:.95rem;transition:transform .15s,box-shadow .15s;cursor:pointer;border:0}
+.btn:hover{transform:translateY(-2px)}
+.btn-p{background:var(--c);color:#fff;box-shadow:0 8px 24px -10px var(--c)}
+.btn-g{background:#fff;color:var(--ink);border:1px solid #dde5e8}
+.tag{display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--c);background:var(--c2);padding:.35em .8em;border-radius:999px}
+.ribbon{background:var(--ink);color:#fff;font-size:.82rem;text-align:center;padding:.55em 1em}
+header{position:sticky;top:0;z-index:20;background:rgba(251,252,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid #e9eef0}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{display:flex;align-items:center;gap:.6em;font-weight:700;font-size:1.05rem}
+.logo i{width:38px;height:38px;border-radius:12px;background:var(--c);display:grid;place-items:center;color:#fff;font-style:normal;font-size:1.3rem}
+.logo small{display:block;font-weight:500;font-size:.72rem;color:var(--mut);letter-spacing:.02em}
+.nav ul{display:flex;gap:1.8em;list-style:none;font-size:.92rem;color:var(--mut)}
+.nav ul a:hover{color:var(--c)}
+.hero{padding:64px 0 72px;background:radial-gradient(900px 400px at 85% 10%,var(--c2),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.1rem,4.6vw,3.4rem);margin:.5em 0 .45em}
+.hero p.lead{font-size:1.1rem;color:var(--mut);max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:.8em;margin-top:1.8em}
+.trust{display:flex;flex-wrap:wrap;gap:1.6em;margin-top:2.2em;font-size:.88rem;color:var(--mut)}
+.trust b{display:block;font-size:1.35rem;color:var(--ink);font-family:Fraunces,serif}
+.hero-img{position:relative}
+.hero-img img{border-radius:28px;aspect-ratio:4/4.4;object-fit:cover;width:100%;box-shadow:0 30px 60px -30px rgba(21,35,43,.45)}
+.float{position:absolute;left:-22px;bottom:28px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 16px 40px -18px rgba(21,35,43,.35);display:flex;gap:12px;align-items:center;font-size:.86rem;max-width:250px}
+.float span{width:40px;height:40px;flex:none;border-radius:50%;background:var(--c2);color:var(--c);display:grid;place-items:center;font-size:1.2rem}
+section{padding:84px 0}
+.head{max-width:620px;margin-bottom:44px}
+.head h2{font-size:clamp(1.7rem,3.2vw,2.4rem);margin:.45em 0 .35em}
+.head p{color:var(--mut)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid #e7edef;border-radius:var(--r);padding:28px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--c);transform:translateY(-3px)}
+.card .ic{width:48px;height:48px;border-radius:14px;background:var(--c2);color:var(--c);display:grid;place-items:center;font-size:1.4rem;margin-bottom:18px}
+.card h3{font-size:1.18rem;margin-bottom:.4em}
+.card p{color:var(--mut);font-size:.94rem}
+.steps{background:var(--ink);color:#fff}
+.steps .head p{color:#b9c6cc}
+.steps .tag{background:rgba(255,255,255,.1);color:#fff}
+.step{border-top:2px solid rgba(255,255,255,.15);padding-top:22px}
+.step b{font-family:Fraunces,serif;font-size:2.2rem;color:var(--c2);opacity:.9}
+.step h3{font-size:1.2rem;margin:.3em 0}
+.step p{color:#b9c6cc;font-size:.94rem}
+.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.about img{border-radius:24px;aspect-ratio:5/4;object-fit:cover;width:100%}
+.list{list-style:none;margin-top:1.4em;display:grid;gap:.8em}
+.list li{display:flex;gap:.7em;align-items:flex-start}
+.list li:before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:var(--c2);color:var(--c);display:grid;place-items:center;font-size:.8rem;font-weight:700;margin-top:2px}
+.chips{display:flex;flex-wrap:wrap;gap:.6em;margin-top:1.6em}
+.chips span{border:1px solid #dde5e8;background:#fff;border-radius:999px;padding:.45em 1em;font-size:.86rem;color:var(--mut)}
+.faq{max-width:780px}
+details{background:#fff;border:1px solid #e7edef;border-radius:14px;padding:18px 22px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1em}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--c);font-size:1.3rem;line-height:1}
+details[open] summary:after{content:"–"}
+details p{color:var(--mut);margin-top:.7em;font-size:.95rem}
+.contact{background:var(--c2)}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.box{background:#fff;border-radius:24px;padding:34px;box-shadow:0 20px 50px -30px rgba(21,35,43,.4)}
+.box dl{display:grid;gap:16px}
+.box dt{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);font-weight:600}
+.box dd{font-weight:500}
+footer{padding:36px 0;font-size:.85rem;color:var(--mut)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1em}
+.wa{position:fixed;right:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.4)}
+.wa svg{width:30px;height:30px;fill:#fff}
+/* painel de personalização da prévia */
+.tune{position:fixed;left:20px;bottom:20px;z-index:30;background:#fff;border-radius:18px;box-shadow:0 18px 50px -16px rgba(21,35,43,.45);padding:16px 18px;width:300px;font-size:.84rem;border:1px solid #e7edef}
+.tune h4{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+.tune h4 button{background:none;border:0;color:var(--mut);cursor:pointer;font-size:1rem}
+.tune .row{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.tune .row:last-child{margin-bottom:0}
+.tune .r{border:1px solid #dde5e8;background:#fff;border-radius:999px;padding:.35em .8em;cursor:pointer;font:inherit;font-size:.8rem}
+.tune .r.on{background:var(--c);border-color:var(--c);color:#fff}
+.tune .sw{width:28px;height:28px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px #dde5e8;cursor:pointer}
+.tune .sw.on{box-shadow:0 0 0 2px var(--ink)}
+.tune.min .body{display:none}
+.fade{transition:opacity .25s}
+.fade.out{opacity:0}
+@media (max-width:900px){
+ .nav ul{display:none}
+ .hero .wrap,.about .wrap,.contact .wrap{grid-template-columns:1fr;gap:36px}
+ .hero{padding:40px 0 56px}
+ .grid3{grid-template-columns:1fr}
+ .float{left:12px;bottom:12px}
+ section{padding:64px 0}
+ .tune{left:12px;right:84px;width:auto;bottom:12px}
+ footer{padding-bottom:180px}
+}
+</style>
+</head>
+<body>
+<div class="ribbon">Prévia feita para o seu projeto. Use o painel no canto para ver o site no seu ramo e na cor do seu logotipo.</div>
+
+<header><div class="wrap nav">
+ <a href="#" class="logo"><i id="logoIc">✚</i><div><span id="brand">Sua Marca</span><small id="brandSub">Clínica médica</small></div></a>
+ <ul><li><a href="#servicos">Serviços</a></li><li><a href="#como">Como funciona</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#duvidas">Dúvidas</a></li><li><a href="#contato">Contato</a></li></ul>
+ <a class="btn btn-p waLink" href="#" target="_blank" rel="noopener">Agendar</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+ <div class="fade">
+  <span class="tag" id="hTag">Atendimento humanizado</span>
+  <h1 id="hTitle">Cuidado de verdade, do primeiro contato ao acompanhamento.</h1>
+  <p class="lead" id="hLead">Consultas com hora marcada, explicação clara e retorno quando você precisar. Agende pelo WhatsApp em menos de um minuto.</p>
+  <div class="cta"><a class="btn btn-p waLink" href="#" target="_blank" rel="noopener">Agendar pelo WhatsApp</a><a class="btn btn-g" href="#servicos">Ver serviços</a></div>
+  <div class="trust"><div><b>Seg a sáb</b>horário estendido</div><div><b>Particular</b>e convênios</div><div><b>Online</b>ou presencial</div></div>
+ </div>
+ <div class="hero-img fade">
+  <img id="hImg" src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=900&q=70&auto=format&fit=crop" alt="Profissional de saúde em atendimento">
+  <div class="float"><span>⏱</span><div><b>Resposta rápida</b><br>agendamento confirmado no mesmo dia</div></div>
+ </div>
+</div></section>
+
+<section id="servicos"><div class="wrap">
+ <div class="head"><span class="tag">Serviços</span><h2 id="sTitle">O que oferecemos</h2><p>Cada serviço tem uma página clara: o que é, para quem serve e como agendar.</p></div>
+ <div class="grid3 fade" id="cards"></div>
+</div></section>
+
+<section class="steps" id="como"><div class="wrap">
+ <div class="head"><span class="tag">Como funciona</span><h2>Simples para o paciente, organizado para você</h2><p>O site leva a pessoa direto para a conversa, já com o serviço escolhido na mensagem.</p></div>
+ <div class="grid3">
+  <div class="step"><b>01</b><h3>Escolha o serviço</h3><p>O paciente entende o que você faz e escolhe o atendimento certo.</p></div>
+  <div class="step"><b>02</b><h3>Agende pelo WhatsApp</h3><p>Um toque abre a conversa com a mensagem pronta. Sem formulário longo.</p></div>
+  <div class="step"><b>03</b><h3>Atendimento e retorno</h3><p>Lembretes e orientações pós-consulta no mesmo canal.</p></div>
+ </div>
+</div></section>
+
+<section class="about" id="sobre"><div class="wrap">
+ <img id="aImg" class="fade" src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=900&q=70&auto=format&fit=crop" alt="Ambiente de atendimento">
+ <div class="fade">
+  <span class="tag">Sobre</span>
+  <h2 style="font-size:clamp(1.7rem,3.2vw,2.4rem);margin:.45em 0 .4em" id="aTitle">Uma equipe que explica, escuta e acompanha</h2>
+  <p style="color:var(--mut)" id="aText">Aqui entra a sua história: formação, há quanto tempo atende e por que escolheu essa área. Texto curto, em primeira pessoa, que passa confiança.</p>
+  <ul class="list" id="aList"></ul>
+  <div class="chips"><span>Particular</span><span>Convênio A</span><span>Convênio B</span><span>Recibo para reembolso</span></div>
+ </div>
+</div></section>
+
+<section id="duvidas"><div class="wrap faq">
+ <div class="head"><span class="tag">Dúvidas frequentes</span><h2>Antes de agendar</h2></div>
+ <div id="faq"></div>
+</div></section>
+
+<section class="contact" id="contato"><div class="wrap">
+ <div><span class="tag">Contato</span><h2 style="font-size:clamp(1.7rem,3.2vw,2.4rem);margin:.45em 0 .4em">Agende seu horário</h2><p style="color:var(--mut);margin-bottom:1.6em">Fale direto com a recepção. Respondemos no mesmo dia útil.</p><a class="btn btn-p waLink" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+ <div class="box"><dl>
+  <div><dt>Endereço</dt><dd>Rua Exemplo, 123, sala 4 · Sua cidade</dd></div>
+  <div><dt>Horário</dt><dd>Seg a sex, 8h às 19h · Sáb, 8h às 12h</dd></div>
+  <div><dt>Telefone / WhatsApp</dt><dd>(00) 00000-0000</dd></div>
+  <div><dt>Site</dt><dd>seudominio.com.br</dd></div>
+ </dl></div>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 <span class="brandName">Sua Marca</span> · Todos os direitos reservados</span><span id="resp">Responsável técnico: Nome Sobrenome · CRM 00000</span></div></footer>
+
+<a class="wa waLink" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.5 6.5 0 0 0 1.3 3.4 14.8 14.8 0 0 0 5.7 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.3z"/></svg></a>
+
+<div class="tune" id="tune">
+ <h4>Ver no seu ramo <button id="tMin" aria-label="Minimizar">–</button></h4>
+ <div class="body">
+  <div class="row" id="rRamo"></div>
+  <h4>Cor do seu logotipo</h4>
+  <div class="row" id="rCor"></div>
+ </div>
+</div>
+
+<script>
+const U=id=>'https://images.unsplash.com/photo-'+id+'?w=900&q=70&auto=format&fit=crop';
+const R={
+ clinica:{n:'Clínica médica',ic:'✚',tag:'Atendimento humanizado',t:'Cuidado de verdade, do primeiro contato ao acompanhamento.',l:'Consultas com hora marcada, explicação clara e retorno quando você precisar. Agende pelo WhatsApp em menos de um minuto.',img:'1576091160399-112ba8d25d1d',img2:'1631217868264-e5b90bb7e133',reg:'CRM',
+  s:[['🩺','Consulta clínica','Avaliação completa, com tempo para ouvir e explicar.'],['🧪','Check-up','Exames de rotina e acompanhamento anual.'],['💻','Teleconsulta','Atendimento online com a mesma atenção.'],['📋','Atestados e laudos','Documentos com agilidade e segurança.'],['❤️','Doenças crônicas','Acompanhamento de pressão, diabetes e colesterol.'],['🔁','Retorno','Revisão de exames sem burocracia.']],
+  li:['Consultas sem pressa, com hora marcada','Prontuário digital e receitas eletrônicas','Ambiente acessível e confortável'],
+  f:[['Preciso de pedido médico para agendar?','Não. Você agenda direto pelo WhatsApp e escolhe o melhor horário.'],['Vocês atendem convênio?','Atendemos particular e os convênios listados. Também emitimos recibo para reembolso.'],['Tem atendimento online?','Sim. A teleconsulta é feita por vídeo, com receita e atestado digitais.']]},
+ odonto:{n:'Odontologia',ic:'◡',tag:'Sorriso saudável',t:'Tratamento odontológico sem medo e sem surpresas no orçamento.',l:'Avaliação clara, plano de tratamento por escrito e acompanhamento em cada etapa. Agende sua avaliação pelo WhatsApp.',img:'1629909613654-28e377c37b09',img2:'1588776814546-1ffcf47267a5',reg:'CRO',
+  s:[['🦷','Limpeza e prevenção','Profilaxia, flúor e orientação de cuidados em casa.'],['✨','Clareamento','Em consultório ou caseiro, com acompanhamento.'],['🔩','Implantes','Planejamento digital e reabilitação completa.'],['😁','Ortodontia','Aparelho fixo e alinhadores transparentes.'],['🩹','Restaurações','Resinas na cor do dente, em uma sessão.'],['🚨','Urgência','Dor de dente? Atendemos no mesmo dia.']],
+  li:['Orçamento detalhado antes de começar','Equipamentos esterilizados e materiais de primeira linha','Parcelamento facilitado'],
+  f:[['A avaliação é paga?','Aqui entra a sua política. Muitas clínicas fazem a 1ª avaliação gratuita.'],['Vocês atendem crianças?','Sim, com abordagem pensada para deixar os pequenos tranquilos.'],['Posso parcelar o tratamento?','Sim. As condições ficam claras no plano de tratamento.']]},
+ fisio:{n:'Fisioterapia',ic:'↻',tag:'Movimento sem dor',t:'Volte a se mover com confiança, com tratamento feito para você.',l:'Avaliação individual, plano de exercícios e evolução medida a cada sessão. Agende sua avaliação pelo WhatsApp.',img:'1544367567-0f2fcb009e0b',img2:'1519494026892-80bbd2d6fd0d',reg:'CREFITO',
+  s:[['🦴','Ortopédica','Coluna, joelho, ombro e recuperação pós-cirúrgica.'],['🏃','Esportiva','Prevenção e retorno ao esporte após lesão.'],['🧘','Pilates clínico','Fortalecimento e postura com acompanhamento.'],['🫁','Respiratória','Reabilitação pulmonar e pós-COVID.'],['👵','Geriátrica','Equilíbrio, força e prevenção de quedas.'],['🏠','Domiciliar','Atendimento na sua casa, com agenda flexível.']],
+  li:['Sessões individuais, sem dividir horário','Evolução registrada a cada sessão','Exercícios para continuar em casa'],
+  f:[['Preciso de encaminhamento médico?','Não é obrigatório. Na avaliação definimos juntos o plano de tratamento.'],['Quantas sessões vou precisar?','Depende do caso. Após a avaliação você recebe uma estimativa por escrito.'],['Vocês atendem em casa?','Sim, nas regiões atendidas. Consulte pelo WhatsApp.']]},
+ psico:{n:'Psicologia',ic:'❋',tag:'Espaço de escuta',t:'Um lugar seguro para falar, entender e cuidar de você.',l:'Atendimento ético e acolhedor, online ou presencial, para adultos, casais e adolescentes. Agende sua primeira sessão pelo WhatsApp.',img:'1584515933487-779824d29309',img2:'1573496359142-b8d87734a5a2',reg:'CRP',
+  s:[['💬','Psicoterapia individual','Ansiedade, autoestima, luto e momentos de transição.'],['👥','Terapia de casal','Comunicação e reconstrução de vínculos.'],['🌱','Adolescentes','Escuta adequada à fase, com apoio aos pais.'],['💻','Atendimento online','Sessões por vídeo, de onde você estiver.'],['🧠','Orientação profissional','Escolhas de carreira com mais clareza.'],['📝','Avaliação psicológica','Com laudo, quando necessário.']],
+  li:['Sigilo e ética profissional em todas as sessões','Horários fixos semanais','Abordagem explicada desde a primeira conversa'],
+  f:[['Como funciona a primeira sessão?','É uma conversa para entender sua demanda e combinar como seguiremos.'],['O atendimento online funciona?','Sim. Tem a mesma ética e sigilo do presencial, com mais flexibilidade.'],['Qual a frequência das sessões?','Em geral semanal, mas ajustamos conforme a sua necessidade.']]}
+};
+const C=[['#1f6f8b','#e8f3f6'],['#2f8a5f','#e7f4ec'],['#5b4fb3','#eeecfa'],['#c2553d','#fbece8'],['#0e7c86','#e3f5f6'],['#22313a','#e9eef0']];
+let cur='clinica';
+function wa(){const m='Olá! Vim pelo site e gostaria de agendar um horário ('+R[cur].n+').';document.querySelectorAll('.waLink').forEach(a=>a.href='https://wa.me/?text='+encodeURIComponent(m))}
+function render(k){cur=k;const d=R[k],f=document.querySelectorAll('.fade');f.forEach(e=>e.classList.add('out'));
+ setTimeout(()=>{
+  brandSub.textContent=d.n;logoIc.textContent=d.ic;hTag.textContent=d.tag;hTitle.textContent=d.t;hLead.textContent=d.l;
+  hImg.src=U(d.img);aImg.src=U(d.img2);sTitle.textContent='Serviços de '+d.n.toLowerCase();
+  cards.innerHTML=d.s.map(s=>`<div class="card"><div class="ic">${s[0]}</div><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+  aList.innerHTML=d.li.map(x=>`<li>${x}</li>`).join('');
+  faq.innerHTML=d.f.map((q,i)=>`<details${i?'':' open'}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
+  resp.textContent='Responsável técnico: Nome Sobrenome · '+d.reg+' 00000';
+  wa();f.forEach(e=>e.classList.remove('out'));
+  rRamo.querySelectorAll('.r').forEach(b=>b.classList.toggle('on',b.dataset.k===k));
+ },220)}
+rRamo.innerHTML=Object.keys(R).map(k=>`<button class="r" data-k="${k}">${R[k].n}</button>`).join('');
+rRamo.onclick=e=>{const k=e.target.dataset.k;if(k)render(k)};
+rCor.innerHTML=C.map((c,i)=>`<button class="sw${i?'':' on'}" data-i="${i}" style="background:${c[0]}" aria-label="Cor ${i+1}"></button>`).join('');
+rCor.onclick=e=>{const i=e.target.dataset.i;if(i==null)return;document.documentElement.style.setProperty('--c',C[i][0]);document.documentElement.style.setProperty('--c2',C[i][1]);rCor.querySelectorAll('.sw').forEach(b=>b.classList.toggle('on',b.dataset.i===i))};
+tMin.onclick=()=>{tune.classList.toggle('min');tMin.textContent=tune.classList.contains('min')?'+':'–'};
+render('clinica');
+</script>
+</body>
+</html>
