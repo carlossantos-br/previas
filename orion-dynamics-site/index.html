@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ORION Dynamics · Prevemos falhas antes que elas parem a sua operação</title>
+<meta name="description" content="Inteligência artificial para operações críticas: previsão de falhas em equipamentos com 30 a 60 dias de antecedência.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#060b14;--bg2:#0a1220;--card:#0e1829;--line:#1b2a40;--tx:#e6edf7;--mut:#8da0b8;--cy:#22d3ee;--bl:#3b82f6;--warn:#f59e0b;--bad:#ef4444}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.mono{font-family:"JetBrains Mono",monospace}
+.preview{background:linear-gradient(90deg,#0e7490,#1d4ed8);color:#fff;font-size:13px;text-align:center;padding:8px 16px}
+header{position:sticky;top:0;z-index:20;background:rgba(6,11,20,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.08em;font-size:18px}
+.logo small{font-weight:500;letter-spacing:.2em;color:var(--cy);font-size:11px;display:block;line-height:1}
+.logo svg{flex:none}
+.menu{display:flex;gap:28px;font-size:14px;color:var(--mut)}
+.menu a:hover{color:var(--tx)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:600;font-size:15px;transition:.2s;border:1px solid transparent;cursor:pointer}
+.btn-p{background:var(--cy);color:#04121a}
+.btn-p:hover{background:#67e8f9}
+.btn-g{border-color:var(--line);color:var(--tx)}
+.btn-g:hover{border-color:var(--cy)}
+.nav .btn{padding:9px 16px;font-size:14px}
+.hero{position:relative;overflow:hidden;padding:88px 0 96px}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;opacity:.22}
+.hero .fade{position:absolute;inset:0;background:radial-gradient(ellipse at 70% 40%,transparent 25%,var(--bg) 75%)}
+.hero:after{content:"";position:absolute;width:620px;height:620px;right:-120px;top:-160px;background:radial-gradient(circle,rgba(34,211,238,.18),transparent 65%)}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--cy);border:1px solid rgba(34,211,238,.35);padding:6px 12px;border-radius:99px;margin-bottom:22px}
+.tag i{width:7px;height:7px;border-radius:50%;background:var(--cy);box-shadow:0 0 10px var(--cy)}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:-.025em;font-weight:800}
+h1 span{background:linear-gradient(90deg,var(--cy),var(--bl));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{margin:22px 0 32px;color:var(--mut);font-size:18px;max-width:540px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.proof{display:flex;gap:32px;margin-top:40px;flex-wrap:wrap}
+.proof b{display:block;font-size:26px;color:var(--tx)}
+.proof span{font-size:13px;color:var(--mut)}
+.panel{background:linear-gradient(180deg,#0f1b2e,#0a1322);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.7),0 0 0 1px rgba(34,211,238,.06)}
+.ph{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--mut);margin-bottom:14px}
+.live{display:flex;align-items:center;gap:6px;color:#34d399}
+.live i{width:7px;height:7px;border-radius:50%;background:#34d399;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.3}}
+.asset{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;margin-top:10px;font-size:13px;background:rgba(255,255,255,.015)}
+.asset b{font-weight:600}
+.asset .st{font-size:11px;padding:3px 8px;border-radius:6px;align-self:center}
+.ok{background:rgba(52,211,153,.12);color:#34d399}
+.wa{background:rgba(245,158,11,.14);color:var(--warn)}
+.asset small{color:var(--mut);grid-column:1/-1}
+.chart{margin-top:6px}
+.chart svg{width:100%;height:auto;display:block}
+.alert{margin-top:12px;border-left:3px solid var(--warn);background:rgba(245,158,11,.07);padding:10px 12px;border-radius:0 10px 10px 0;font-size:13px}
+.alert b{color:var(--warn)}
+section{padding:96px 0}
+.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--cy);margin-bottom:12px}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.15;letter-spacing:-.02em;max-width:720px}
+.sub{color:var(--mut);margin-top:14px;max-width:640px;font-size:17px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;transition:.25s}
+.card:hover{border-color:rgba(34,211,238,.45);transform:translateY(-3px)}
+.ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(34,211,238,.1);color:var(--cy);margin-bottom:18px}
+.card h3{font-size:18px;margin-bottom:8px}
+.card p{color:var(--mut);font-size:15px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.cost{display:grid;gap:14px}
+.cost div{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.cost b{display:block}
+.cost span{color:var(--mut);font-size:14px}
+.cost .n{font-family:"JetBrains Mono",monospace;color:var(--bad);font-size:13px;flex:none;margin-top:2px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px;counter-reset:s}
+.step{position:relative;padding:28px;border-radius:16px;border:1px solid var(--line);background:linear-gradient(180deg,var(--card),transparent)}
+.step:before{counter-increment:s;content:"0" counter(s);font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--cy);display:block;margin-bottom:22px}
+.step h3{font-size:19px;margin-bottom:8px}
+.step p{color:var(--mut);font-size:15px}
+.step:not(:last-child):after{content:"";position:absolute;top:38px;right:-20px;width:20px;height:1px;background:var(--cy);opacity:.5}
+.sectors{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:48px}
+.sec{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--card);min-height:190px;display:flex;flex-direction:column;justify-content:flex-end;padding:20px;position:relative}
+.sec svg{position:absolute;top:18px;left:20px;color:var(--cy);opacity:.9}
+.sec:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 10%,rgba(59,130,246,.18),transparent 60%)}
+.sec b{position:relative;font-size:17px}
+.sec span{position:relative;color:var(--mut);font-size:13px}
+.diff{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:8px}
+.diff div{padding:18px 0;border-top:1px solid var(--line)}
+.diff b{display:block;margin-bottom:4px}
+.diff span{color:var(--mut);font-size:15px}
+.final{background:radial-gradient(ellipse at 50% 0,rgba(34,211,238,.16),transparent 60%),var(--bg2)}
+.contact{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+form{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;display:grid;gap:14px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{font-size:13px;color:var(--mut);display:grid;gap:6px}
+input,textarea{background:#0a1322;border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--tx);font:inherit;font-size:15px;width:100%}
+input:focus,textarea:focus{outline:none;border-color:var(--cy)}
+textarea{min-height:110px;resize:vertical}
+.note{font-size:12px;color:var(--mut)}
+.chan{display:grid;gap:12px;margin-top:28px}
+.chan a{display:flex;gap:14px;align-items:center;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.chan a:hover{border-color:var(--cy)}
+.chan small{display:block;color:var(--mut);font-size:13px}
+.ok-msg{display:none;padding:14px;border-radius:10px;background:rgba(52,211,153,.12);color:#34d399;font-size:14px}
+footer{padding:36px 0;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.wpp{position:fixed;right:20px;bottom:20px;z-index:30;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+@media(max-width:960px){
+ .hero .wrap,.split,.contact{grid-template-columns:1fr}
+ .grid3,.steps{grid-template-columns:1fr}
+ .sectors{grid-template-columns:repeat(2,1fr)}
+ .step:after{display:none}
+ .menu{display:none}
+}
+@media(max-width:560px){
+ .wrap{padding:0 18px}
+ .hero{padding:56px 0 64px}
+ section{padding:68px 0}
+ .row,.diff{grid-template-columns:1fr}
+ .sec{min-height:150px;padding:16px}
+ .nav .btn{display:none}
+ .proof{gap:22px}
+ .lead{font-size:16px}
+}
+</style>
+</head>
+<body>
+
+<div class="preview">Prévia feita para o seu projeto no 99Freelas · a versão final é montada em WordPress, com os seus textos, logo e fotos</div>
+
+<header>
+ <div class="wrap nav">
+  <a href="#" class="logo" aria-label="ORION Dynamics">
+   <svg width="34" height="34" viewBox="0 0 34 34" fill="none"><circle cx="17" cy="17" r="15" stroke="#22d3ee" stroke-width="1.5" opacity=".5"/><circle cx="17" cy="17" r="9" stroke="#3b82f6" stroke-width="1.5"/><circle cx="17" cy="17" r="3" fill="#22d3ee"/><circle cx="29" cy="11" r="2" fill="#22d3ee"/><circle cx="6" cy="24" r="1.6" fill="#3b82f6"/></svg>
+   <span>ORION<small>DYNAMICS</small></span>
+  </a>
+  <nav class="menu"><a href="#solucao">Solução</a><a href="#como">Como funciona</a><a href="#setores">Setores</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
+  <a href="#contato" class="btn btn-p">Solicitar diagnóstico</a>
+ </div>
+</header>
+
+<section class="hero">
+ <div class="fade"></div>
+ <div class="wrap">
+  <div>
+   <div class="tag"><i></i>IA para operações críticas</div>
+   <h1>Prevemos falhas <span>antes que elas parem</span> a sua operação.</h1>
+   <p class="lead">A ORION Dynamics monitora seus equipamentos críticos com inteligência artificial e avisa com antecedência quando algo vai falhar, para você agir no tempo da manutenção, não da emergência.</p>
+   <div class="cta">
+    <a href="#contato" class="btn btn-p">Agendar uma reunião →</a>
+    <a href="#como" class="btn btn-g">Ver como funciona</a>
+   </div>
+   <div class="proof">
+    <div><b class="mono">30–60 dias</b><span>de antecedência na previsão</span></div>
+    <div><b class="mono">24/7</b><span>monitoramento contínuo</span></div>
+    <div><b class="mono">5 setores</b><span>indústria, energia, mineração…</span></div>
+   </div>
+  </div>
+
+  <div class="panel" aria-label="Exemplo ilustrativo do painel">
+   <div class="ph"><span class="mono">ORION · painel de ativos</span><span class="live"><i></i>ao vivo</span></div>
+   <div class="chart">
+    <svg viewBox="0 0 400 150" role="img" aria-label="Gráfico de risco de falha subindo">
+     <defs><linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient></defs>
+     <g stroke="#1b2a40"><line x1="0" y1="30" x2="400" y2="30"/><line x1="0" y1="75" x2="400" y2="75"/><line x1="0" y1="120" x2="400" y2="120"/></g>
+     <line x1="0" y1="40" x2="400" y2="40" stroke="#ef4444" stroke-dasharray="4 4" opacity=".7"/>
+     <text x="4" y="35" fill="#f87171" font-size="10" font-family="JetBrains Mono">limite de falha</text>
+     <path d="M0 118 L40 114 L80 116 L120 110 L160 112 L200 104 L240 98 L270 90" fill="none" stroke="#22d3ee" stroke-width="2.2"/>
+     <path d="M0 118 L40 114 L80 116 L120 110 L160 112 L200 104 L240 98 L270 90 L270 150 L0 150Z" fill="url(#g)"/>
+     <path d="M270 90 L310 76 L350 60 L388 44" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="5 5"/>
+     <line x1="270" y1="20" x2="270" y2="140" stroke="#8da0b8" opacity=".4"/>
+     <text x="276" y="138" fill="#8da0b8" font-size="10" font-family="JetBrains Mono">hoje</text>
+     <circle cx="388" cy="44" r="5" fill="#f59e0b"/>
+     <text x="380" y="22" text-anchor="end" fill="#f59e0b" font-size="10" font-family="JetBrains Mono">previsão: ~41 dias</text>
+    </svg>
+   </div>
+   <div class="alert"><b>Alerta de risco · Bomba centrífuga B-07</b><br>Vibração acima do padrão. Recomendação: trocar o rolamento na próxima parada programada.</div>
+   <div class="asset"><b>Compressor C-12</b><span class="st ok">Normal</span><small>Temperatura e pressão dentro do padrão</small></div>
+   <div class="asset"><b>Correia transportadora T-03</b><span class="st wa">Atenção</span><small>Tendência de desgaste · revisar em 55 dias</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="alt" id="sobre">
+ <div class="wrap split">
+  <div>
+   <div class="eyebrow">O problema que resolvemos</div>
+   <h2>Uma parada inesperada custa muito mais do que a manutenção.</h2>
+   <p class="sub">Em indústrias, usinas, mineradoras e centros logísticos, um único equipamento parado pode travar a operação inteira. A ORION Dynamics existe para trocar a surpresa pelo planejamento.</p>
+  </div>
+  <div class="cost">
+   <div><span class="n">01</span><p><b>Paradas inesperadas</b><span>Linha parada, produção perdida e contrato atrasado.</span></p></div>
+   <div><span class="n">02</span><p><b>Custos emergenciais</b><span>Peça urgente, frete expresso e equipe fora de hora.</span></p></div>
+   <div><span class="n">03</span><p><b>Prejuízos milionários</b><span>Dano em cadeia a outros equipamentos e riscos à segurança.</span></p></div>
+  </div>
+ </div>
+</section>
+
+<section id="solucao">
+ <div class="wrap">
+  <div class="eyebrow">Nossa solução</div>
+  <h2>Uma plataforma de IA que enxerga o desgaste antes da quebra.</h2>
+  <p class="sub">Conectada aos sensores e sistemas que você já tem, ela aprende o comportamento normal de cada equipamento e aponta o que está saindo do padrão.</p>
+  <div class="grid3">
+   <div class="card"><div class="ic"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h4l3-8 4 16 3-8h4"/></svg></div><h3>Monitoramento de equipamentos críticos</h3><p>Vibração, temperatura, pressão e consumo acompanhados de forma contínua, em um só painel.</p></div>
+   <div class="card"><div class="ic"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M11 6v5l3 2"/></svg></div><h3>Previsão de falhas com 30 a 60 dias</h3><p>Tempo de sobra para comprar a peça, programar a parada e escalar a equipe certa.</p></div>
+   <div class="card"><div class="ic"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 2 2 19h18L11 2z"/><path d="M11 9v4M11 16h.01"/></svg></div><h3>Alertas e recomendações</h3><p>Cada alerta vem com o nível de risco e a ação de manutenção preventiva recomendada.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="alt" id="como">
+ <div class="wrap">
+  <div class="eyebrow">Como funciona</div>
+  <h2>Três etapas, do sensor à decisão.</h2>
+  <div class="steps">
+   <div class="step"><h3>Conexão</h3><p>Integramos a plataforma aos sensores e sistemas que a sua operação já utiliza.</p></div>
+   <div class="step"><h3>Análise por IA</h3><p>Os modelos de inteligência artificial analisam os dados e identificam padrões de falha.</p></div>
+   <div class="step"><h3>Previsão e ação</h3><p>Você recebe a previsão da falha e a recomendação da melhor ação, antes da parada.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="setores">
+ <div class="wrap">
+  <div class="eyebrow">Setores atendidos</div>
+  <h2>Feita para operações que não podem parar.</h2>
+  <div class="sectors">
+   <div class="sec"><svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 28V14l8 5v-5l8 5V6h10v22z"/></svg><b>Indústrias</b><span>Linhas de produção</span></div>
+   <div class="sec"><svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 2 6 17h8l-2 11 11-15h-8z"/></svg><b>Energia</b><span>Usinas e subestações</span></div>
+   <div class="sec"><svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 26 13 8l5 8 3-4 6 14z"/></svg><b>Mineração</b><span>Britagem e transporte</span></div>
+   <div class="sec"><svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="9" width="17" height="12"/><path d="M19 13h5l4 4v4h-9"/><circle cx="8" cy="24" r="2.5"/><circle cx="23" cy="24" r="2.5"/></svg><b>Logística</b><span>Grandes centros</span></div>
+   <div class="sec"><svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 27h24M6 27V11l9-7 9 7v16M12 27v-8h6v8"/></svg><b>Infraestrutura</b><span>Ativos de grande porte</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="alt">
+ <div class="wrap split">
+  <div>
+   <div class="eyebrow">Por que a ORION Dynamics</div>
+   <h2>Tecnologia de ponta com foco no que importa: a operação rodando.</h2>
+  </div>
+  <div class="diff">
+   <div><b>Usa o que você já tem</b><span>Integração com os sensores e sistemas existentes.</span></div>
+   <div><b>Antecedência real</b><span>Janela de 30 a 60 dias para planejar a manutenção.</span></div>
+   <div><b>Recomendação, não só alarme</b><span>Cada alerta diz o que fazer e quando.</span></div>
+   <div><b>Feita para operações críticas</b><span>Indústria, energia, mineração, logística e infraestrutura.</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="final" id="contato">
+ <div class="wrap contact">
+  <div>
+   <div class="eyebrow">Fale com a gente</div>
+   <h2>Solicite um diagnóstico da sua operação.</h2>
+   <p class="sub">Conte quais equipamentos são críticos para você. Nossa equipe retorna para agendar uma reunião.</p>
+   <div class="chan">
+    <a href="#contato"><svg width="24" height="24" viewBox="0 0 24 24" fill="#25d366"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.2.5.4.1.1.1.7-.1 1.3z"/></svg><span><b>WhatsApp comercial</b><small>o seu número entra aqui</small></span></a>
+    <a href="#contato"><svg width="24" height="24" fill="none" stroke="#22d3ee" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span><b>E-mail comercial</b><small>o seu e-mail entra aqui</small></span></a>
+   </div>
+  </div>
+  <form onsubmit="event.preventDefault();this.querySelector('.ok-msg').style.display='block';">
+   <div class="row">
+    <label>Nome<input required placeholder="Seu nome"></label>
+    <label>Empresa<input required placeholder="Nome da empresa"></label>
+   </div>
+   <div class="row">
+    <label>E-mail<input type="email" required placeholder="voce@empresa.com"></label>
+    <label>Telefone<input placeholder="(00) 00000-0000"></label>
+   </div>
+   <label>Mensagem<textarea placeholder="Quais equipamentos você quer monitorar?"></textarea></label>
+   <button class="btn btn-p" type="submit">Enviar solicitação</button>
+   <div class="ok-msg">Demonstração: na versão final, o pedido chega no e-mail comercial e fica salvo no painel do WordPress.</div>
+   <p class="note">Formulário de demonstração. Nenhum dado é enviado nesta prévia.</p>
+  </form>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap"><span>© ORION Dynamics · Inteligência artificial para operações críticas</span><span>Prévia de layout · conteúdo com base no pedido</span></div>
+</footer>
+
+<a class="wpp" href="#contato" aria-label="WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.2.5.4.1.1.1.7-.1 1.3z"/></svg></a>
+
+</body>
+</html>
