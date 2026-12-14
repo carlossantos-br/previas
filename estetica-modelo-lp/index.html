@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Prévia — Landing page para clínica de estética</title>
+<meta name="description" content="Tratamentos faciais e corporais com avaliação gratuita. Agende pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--c:#b5838d;--c2:#f6ecee;--ink:#2b2226;--mut:#6f6266;--bg:#fffcfb;--r:20px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:84px}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,92%);margin:0 auto}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.01em;overflow-wrap:break-word}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;padding:.95em 1.5em;border-radius:999px;font-weight:600;font-size:.95rem;transition:transform .15s,box-shadow .15s;cursor:pointer;border:0;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn-p{background:var(--c);color:#fff;box-shadow:0 10px 26px -12px var(--c)}
+.btn-g{background:#fff;color:var(--ink);border:1px solid #eadfe1}
+.tag{display:inline-block;font-size:.75rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--c)}
+.ribbon{background:var(--ink);color:#fff;font-size:.8rem;text-align:center;padding:.55em 1em}
+header{position:sticky;top:0;z-index:20;background:rgba(255,252,251,.93);backdrop-filter:blur(10px);border-bottom:1px solid #f0e6e8}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:1em}
+.logo{font-family:"Cormorant Garamond",serif;font-size:1.55rem;font-weight:700;letter-spacing:.01em;white-space:nowrap}
+.logo span{color:var(--c)}
+.nav ul{display:flex;gap:1.8em;list-style:none;font-size:.9rem;color:var(--mut)}
+.nav ul a:hover{color:var(--c)}
+.nav .btn{padding:.65em 1.1em;font-size:.85rem}
+.hero{padding:56px 0 76px;background:radial-gradient(800px 420px at 90% 0%,var(--c2),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,5.2vw,4rem);margin:.35em 0 .4em}
+.hero h1 em{font-style:italic;color:var(--c)}
+.lead{font-size:1.08rem;color:var(--mut);max-width:33em}
+.cta{display:flex;flex-wrap:wrap;gap:.8em;margin-top:1.8em}
+.trust{display:flex;flex-wrap:wrap;gap:1.8em;margin-top:2.2em;font-size:.86rem;color:var(--mut)}
+.trust b{display:block;font-size:1.6rem;color:var(--ink);font-family:"Cormorant Garamond",serif}
+.hero-img{position:relative}
+.ph{background:linear-gradient(135deg,var(--c2),#fff);border-radius:var(--r);overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+.hero-img .ph{border-radius:200px 200px 28px 28px;aspect-ratio:4/4.8;box-shadow:0 30px 60px -30px rgba(43,34,38,.45)}
+.float{position:absolute;left:-18px;bottom:30px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 16px 40px -18px rgba(43,34,38,.35);font-size:.85rem;max-width:230px}
+.float b{display:block;font-size:.95rem}
+.stars{color:#d4a24c;letter-spacing:2px}
+section{padding:84px 0}
+.head{max-width:640px;margin-bottom:44px}
+.head.c{margin-inline:auto;text-align:center}
+.head h2{font-size:clamp(2rem,3.6vw,2.9rem);margin:.3em 0 .3em}
+.head p{color:var(--mut)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid #f0e6e8;border-radius:var(--r);overflow:hidden;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 40px -28px rgba(43,34,38,.4)}
+.card .ph{border-radius:0;aspect-ratio:16/10}
+.card div.t{padding:22px 24px 26px}
+.card h3{font-size:1.45rem;margin-bottom:.25em}
+.card p{color:var(--mut);font-size:.92rem}
+.card .lnk{display:inline-block;margin-top:.8em;font-weight:600;font-size:.88rem;color:var(--c)}
+.ben{background:var(--c2)}
+.ben .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.ben .it{background:#fff;border-radius:var(--r);padding:26px}
+.ben .it i{font-style:normal;font-size:1.5rem;display:block;margin-bottom:.4em}
+.ben .it h3{font-size:1.3rem;margin-bottom:.2em}
+.ben .it p{font-size:.9rem;color:var(--mut)}
+.steps .grid3{counter-reset:s}
+.step{border-top:1px solid #eadfe1;padding-top:22px}
+.step b{font-family:"Cormorant Garamond",serif;font-size:2.6rem;color:var(--c);line-height:1}
+.step h3{font-size:1.4rem;margin:.3em 0 .2em}
+.step p{color:var(--mut);font-size:.93rem}
+.dep{background:var(--ink);color:#fff}
+.dep .head p{color:#cbbec1}
+.dep .tag{color:#e7c3ca}
+.q{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:var(--r);padding:26px}
+.q p{font-family:"Cormorant Garamond",serif;font-size:1.3rem;line-height:1.35;margin:.5em 0 1em}
+.q small{color:#cbbec1}
+.note{font-size:.78rem;color:#a99ca0;margin-top:18px;text-align:center}
+.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+details{border-bottom:1px solid #eadfe1;padding:18px 0}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1em}
+summary::after{content:"+";color:var(--c);font-size:1.3rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--mut);margin-top:.6em;font-size:.94rem}
+.contato{background:linear-gradient(160deg,var(--c2),#fff)}
+.contato .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+form{background:#fff;border-radius:24px;padding:30px;box-shadow:0 30px 60px -36px rgba(43,34,38,.45);display:grid;gap:14px}
+label{font-size:.82rem;font-weight:600;color:var(--mut);display:grid;gap:6px}
+input,select{font:inherit;padding:.85em 1em;border:1px solid #e6dadd;border-radius:12px;background:#fffcfb;width:100%}
+input:focus,select:focus{outline:2px solid var(--c);border-color:transparent}
+form small{color:var(--mut);font-size:.78rem}
+.ok{display:none;background:var(--c2);border-radius:12px;padding:12px 14px;font-size:.9rem}
+.info{list-style:none;display:grid;gap:12px;margin-top:1.4em;color:var(--mut)}
+.info b{color:var(--ink)}
+footer{padding:36px 0;border-top:1px solid #f0e6e8;font-size:.85rem;color:var(--mut)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1em}
+.wa{position:fixed;right:18px;bottom:98px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 28px -10px rgba(0,0,0,.4)}
+.wa svg{width:30px;height:30px;fill:#fff}
+/* painel da prévia */
+.panel{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1px solid #eadfe1;box-shadow:0 -10px 30px -20px rgba(0,0,0,.3)}
+.panel .wrap{display:flex;align-items:center;gap:14px;height:76px;overflow-x:auto;scrollbar-width:none}
+.panel .wrap::-webkit-scrollbar{display:none}
+.panel strong{font-size:.8rem;white-space:nowrap;color:var(--mut);font-weight:600}
+.chip{flex:none;display:flex;align-items:center;gap:8px;border:1px solid #eadfe1;background:#fff;border-radius:999px;padding:.55em 1em;font:600 .85rem Inter,sans-serif;cursor:pointer;white-space:nowrap;color:var(--ink)}
+.chip i{width:14px;height:14px;border-radius:50%;display:block}
+.chip.on{border-color:var(--ink);background:var(--ink);color:#fff}
+@media (max-width:900px){
+ .nav ul{display:none}
+ .hero .wrap,.contato .wrap,.faq .wrap{grid-template-columns:1fr;gap:36px}
+ .grid3{grid-template-columns:1fr}
+ .ben .grid4{grid-template-columns:1fr 1fr}
+ .hero-img{max-width:420px}
+ section{padding:64px 0}
+}
+@media (max-width:480px){
+ .hero{padding-top:36px}
+ .hero h1{font-size:2.3rem}
+ .ben .grid4{grid-template-columns:1fr}
+ .float{left:10px;bottom:14px}
+ .nav .btn{display:none}
+ .cta .btn{flex:1 1 100%}
+ form{padding:22px}
+}
+</style>
+</head>
+<body>
+<div class="ribbon">Prévia feita para o seu projeto · nome da clínica, fotos e depoimentos são de exemplo</div>
+<header><div class="wrap nav">
+ <a href="#" class="logo" data-k="logo">Clínica <span>Aurora</span></a>
+ <ul><li><a href="#tratamentos">Tratamentos</a></li><li><a href="#como">Como funciona</a></li><li><a href="#depoimentos">Depoimentos</a></li><li><a href="#faq">Dúvidas</a></li></ul>
+ <a href="#contato" class="btn btn-p">Agendar avaliação</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+ <div>
+  <span class="tag" data-k="cidade">Estética facial e corporal · Campinas</span>
+  <h1 data-k="h1" data-html>Sua pele mais leve e cuidada, <em>com resultado que dá para ver</em></h1>
+  <p class="lead" data-k="lead">Protocolos personalizados depois de uma avaliação sem custo. Você entende o que vai ser feito, quantas sessões precisa e quanto investe, antes de começar.</p>
+  <div class="cta"><a href="#contato" class="btn btn-p">Quero minha avaliação gratuita</a><a href="#tratamentos" class="btn btn-g">Ver tratamentos</a></div>
+  <div class="trust"><div><b>+2.000</b>atendimentos</div><div><b>4,9 ★</b>no Google</div><div><b>8 anos</b>de clínica</div></div>
+ </div>
+ <div class="hero-img">
+  <div class="ph"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=75" alt="Tratamento facial" onerror="this.remove()"></div>
+  <div class="float"><span class="stars">★★★★★</span><b>"Minha pele mudou em 4 sessões."</b>Avaliação de paciente</div>
+ </div>
+</div></section>
+
+<section id="tratamentos"><div class="wrap">
+ <div class="head"><span class="tag">Tratamentos</span><h2>O que a gente faz por você</h2><p>Facial, corporal e bem-estar, sempre com produtos profissionais e protocolo pensado para o seu tipo de pele.</p></div>
+ <div class="grid3">
+  <div class="card"><div class="ph"><img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=700&q=70" alt="Limpeza de pele" onerror="this.remove()"></div><div class="t"><h3>Limpeza de pele profunda</h3><p>Remove impurezas, cravos e oleosidade, e devolve o viço. Ideal a cada 30–45 dias.</p><a href="#contato" class="lnk">Agendar →</a></div></div>
+  <div class="card"><div class="ph"><img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=700&q=70" alt="Cuidados com a pele" onerror="this.remove()"></div><div class="t"><h3>Peeling e microagulhamento</h3><p>Melhora manchas, marcas de acne e textura, estimulando o colágeno da pele.</p><a href="#contato" class="lnk">Agendar →</a></div></div>
+  <div class="card"><div class="ph"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=700&q=70" alt="Massagem" onerror="this.remove()"></div><div class="t"><h3>Drenagem e modeladora</h3><p>Reduz o inchaço, ativa a circulação e ajuda a contornar o corpo com sessões semanais.</p><a href="#contato" class="lnk">Agendar →</a></div></div>
+ </div>
+</div></section>
+
+<section class="ben"><div class="wrap">
+ <div class="head c"><span class="tag">Por que aqui</span><h2>Cuidado de verdade, do primeiro contato ao resultado</h2></div>
+ <div class="grid4">
+  <div class="it"><i>✦</i><h3>Avaliação sem custo</h3><p>Você sai sabendo o protocolo, o número de sessões e o valor.</p></div>
+  <div class="it"><i>◎</i><h3>Equipe habilitada</h3><p>Profissionais com formação em estética e atualização constante.</p></div>
+  <div class="it"><i>❖</i><h3>Produtos profissionais</h3><p>Linhas dermatológicas e equipamentos com registro na Anvisa.</p></div>
+  <div class="it"><i>♡</i><h3>Acompanhamento</h3><p>Fotos de evolução e retorno para ajustar o tratamento.</p></div>
+ </div>
+</div></section>
+
+<section id="como" class="steps"><div class="wrap">
+ <div class="head"><span class="tag">Como funciona</span><h2>Três passos até a sua primeira sessão</h2></div>
+ <div class="grid3">
+  <div class="step"><b>01</b><h3>Você chama</h3><p>Pelo formulário ou WhatsApp. Respondemos no mesmo dia útil.</p></div>
+  <div class="step"><b>02</b><h3>Avaliação</h3><p>30 minutos na clínica para entender sua pele e o seu objetivo.</p></div>
+  <div class="step"><b>03</b><h3>Seu protocolo</h3><p>Plano por escrito, com sessões, cuidados em casa e valores.</p></div>
+ </div>
+</div></section>
+
+<section id="depoimentos" class="dep"><div class="wrap">
+ <div class="head c"><span class="tag">Depoimentos</span><h2>Quem já passou por aqui</h2><p>Na versão final entram as avaliações reais das suas pacientes.</p></div>
+ <div class="grid3">
+  <div class="q"><span class="stars">★★★★★</span><p>"Fiz a limpeza e o peeling e as manchas clarearam muito. Atendimento atencioso do começo ao fim."</p><small>Paciente · limpeza + peeling</small></div>
+  <div class="q"><span class="stars">★★★★★</span><p>"A avaliação foi detalhada e eu soube exatamente quanto ia gastar. Nada de surpresa."</p><small>Paciente · microagulhamento</small></div>
+  <div class="q"><span class="stars">★★★★★</span><p>"As sessões de drenagem fizeram diferença já na segunda semana. Ambiente lindo e tranquilo."</p><small>Paciente · drenagem</small></div>
+ </div>
+ <p class="note">Depoimentos de exemplo, só para a prévia.</p>
+</div></section>
+
+<section id="faq" class="faq"><div class="wrap">
+ <div class="head"><span class="tag">Dúvidas</span><h2>Perguntas frequentes</h2><p>Não achou a sua? Chame no WhatsApp.</p></div>
+ <div>
+  <details open><summary>A avaliação é mesmo gratuita?</summary><p>Sim. Ela serve para montar o seu protocolo, e você não tem compromisso de fechar.</p></details>
+  <details><summary>Quantas sessões vou precisar?</summary><p>Depende do tratamento e da sua pele. Na avaliação você recebe o número estimado de sessões por escrito.</p></details>
+  <details><summary>Dói? Tem tempo de recuperação?</summary><p>A maioria dos tratamentos é confortável e você volta à rotina no mesmo dia. Quando há recuperação, avisamos antes.</p></details>
+  <details><summary>Quais formas de pagamento?</summary><p>Pix, cartão de crédito em até 10x e pacotes com desconto.</p></details>
+  <details><summary>Onde fica a clínica?</summary><p data-k="end">Rua de Exemplo, 123 · Centro · Campinas/SP. Estacionamento conveniado ao lado.</p></details>
+ </div>
+</div></section>
+
+<section id="contato" class="contato"><div class="wrap">
+ <div>
+  <span class="tag">Agende agora</span>
+  <h2 style="font-size:clamp(2rem,3.6vw,2.9rem);margin:.3em 0">Sua avaliação gratuita começa aqui</h2>
+  <p class="lead">Deixe seu nome e WhatsApp. A gente chama para marcar o melhor horário.</p>
+  <ul class="info"><li><b>Horário:</b> seg a sex 9h–19h · sáb 9h–13h</li><li><b>Endereço:</b> <span data-k="end2">Rua de Exemplo, 123 · Campinas/SP</span></li></ul>
+ </div>
+ <form id="f">
+  <label>Seu nome<input required name="n" placeholder="Como podemos te chamar?"></label>
+  <label>WhatsApp<input required name="w" inputmode="tel" placeholder="(00) 00000-0000"></label>
+  <label>Tratamento de interesse<select name="t"><option>Limpeza de pele</option><option>Peeling / microagulhamento</option><option>Drenagem / modeladora</option><option>Ainda não sei, quero avaliar</option></select></label>
+  <button class="btn btn-p" type="submit">Quero ser chamada</button>
+  <div class="ok" id="ok">Prévia: na versão final, o contato chega no seu e-mail, fica salvo numa planilha e conta como conversão no Analytics e no Pixel.</div>
+  <small>Seus dados são usados só para o agendamento.</small>
+ </form>
+</div></section>
+
+<footer><div class="wrap"><span data-k="foot">© Clínica Aurora · Estética facial e corporal</span><span>Responsável técnica: nome e registro profissional</span></div></footer>
+
+<a class="wa" href="#contato" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1s-.5-.2-.7.2l-1 1.2c-.2.2-.4.3-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 2.1.9 3 1 4 .8.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5l-.6-.3z"/></svg></a>
+
+<div class="panel"><div class="wrap">
+ <strong>Mesmo modelo, outra clínica →</strong>
+ <button class="chip on" data-p="0"><i style="background:#b5838d"></i>Clínica Aurora</button>
+ <button class="chip" data-p="1"><i style="background:#5e8b7e"></i>Essenza Estética</button>
+ <button class="chip" data-p="2"><i style="background:#9a7b4f"></i>Studio Lumière</button>
+</div></div>
+
+<script>
+/* ======= EDITE AQUI: cada clínica é um bloco. Duplicar a página = trocar estes dados. ======= */
+const CLINICAS = [
+ {cor:"#b5838d",cor2:"#f6ecee",logo:'Clínica <span>Aurora</span>',cidade:"Estética facial e corporal · Campinas",
+  h1:'Sua pele mais leve e cuidada, <em>com resultado que dá para ver</em>',
+  lead:"Protocolos personalizados depois de uma avaliação sem custo. Você entende o que vai ser feito, quantas sessões precisa e quanto investe, antes de começar.",
+  end:"Rua de Exemplo, 123 · Centro · Campinas/SP. Estacionamento conveniado ao lado.",end2:"Rua de Exemplo, 123 · Campinas/SP",foot:"© Clínica Aurora · Estética facial e corporal"},
+ {cor:"#5e8b7e",cor2:"#e9f2ef",logo:'Essenza <span>Estética</span>',cidade:"Estética avançada · Belo Horizonte",
+  h1:'Tratamentos que respeitam a sua pele <em>e o seu tempo</em>',
+  lead:"Sessões objetivas, equipamentos modernos e um plano claro desde a primeira conversa. Agende sua avaliação gratuita.",
+  end:"Av. de Exemplo, 456 · Savassi · Belo Horizonte/MG.",end2:"Av. de Exemplo, 456 · Belo Horizonte/MG",foot:"© Essenza Estética · Estética avançada"},
+ {cor:"#9a7b4f",cor2:"#f4eee5",logo:'Studio <span>Lumière</span>',cidade:"Estética e bem-estar · Curitiba",
+  h1:'Autoestima começa no espelho, <em>e continua no cuidado</em>',
+  lead:"Do facial ao corporal, cada protocolo é montado para você. A primeira avaliação é por nossa conta.",
+  end:"Rua de Exemplo, 789 · Batel · Curitiba/PR.",end2:"Rua de Exemplo, 789 · Curitiba/PR",foot:"© Studio Lumière · Estética e bem-estar"}
+];
+/* ============================================================================================ */
+function aplica(i){const c=CLINICAS[i],r=document.documentElement.style;r.setProperty('--c',c.cor);r.setProperty('--c2',c.cor2);
+ document.querySelectorAll('[data-k]').forEach(el=>{const v=c[el.dataset.k];if(v!=null)el.innerHTML=v});
+ document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('on',+b.dataset.p===i));}
+document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>aplica(+b.dataset.p));
+document.getElementById('f').onsubmit=e=>{e.preventDefault();document.getElementById('ok').style.display='block'};
+</script>
+</body>
+</html>
