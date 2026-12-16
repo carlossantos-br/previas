@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Prévia · Página de produto · Exx Nutrition</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0f12;--bg2:#15181d;--card:#1b1f26;--line:#2a2f38;--tx:#f3f1ec;--mut:#a3a8b2;--ac:#f2b43c;--ac2:#ff7a2f;--ok:#3ccf91}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.55;-webkit-font-smoothing:antialiased;padding-bottom:84px}
+h1,h2,h3,.big{font-family:Archivo,Inter,sans-serif;letter-spacing:-.02em;line-height:1.08}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.ribbon{background:var(--ac);color:#111;font-size:13px;text-align:center;padding:8px 14px;font-weight:600}
+.topbar{background:#000;color:var(--mut);font-size:12.5px;text-align:center;padding:7px 10px;letter-spacing:.02em}
+.topbar b{color:var(--tx)}
+header.nav{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;max-width:1120px;margin:0 auto}
+.logo{font-family:Archivo;font-weight:900;font-size:22px;letter-spacing:.04em}
+.logo span{color:var(--ac)}
+.nav small{color:var(--mut);font-size:13px}
+/* HERO */
+.hero{display:grid;grid-template-columns:1fr;gap:28px;padding:8px 0 40px}
+.stage{position:relative;border-radius:24px;overflow:hidden;background:radial-gradient(120% 90% at 50% 20%,#2c2417 0%,#15130f 55%,#0d0f12 100%);aspect-ratio:1/1;display:flex;align-items:center;justify-content:center}
+.stage:before{content:"";position:absolute;width:70%;height:70%;border-radius:50%;background:radial-gradient(circle,rgba(242,180,60,.35),transparent 65%);filter:blur(10px)}
+.stage .floor{position:absolute;bottom:13%;width:56%;height:22px;border-radius:50%;background:rgba(0,0,0,.55);filter:blur(8px)}
+.stage svg{position:relative;width:58%;height:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))}
+.chip{position:absolute;background:rgba(13,15,18,.78);border:1px solid var(--line);backdrop-filter:blur(6px);border-radius:999px;padding:7px 12px;font-size:12.5px;font-weight:600}
+.chip.c1{top:16px;left:16px}.chip.c2{top:16px;right:16px;color:var(--ac)}
+.thumbs{display:flex;gap:10px;margin-top:12px}
+.thumbs button{flex:1;aspect-ratio:1/1;border-radius:14px;border:1px solid var(--line);background:var(--bg2);color:var(--mut);font-size:11px;cursor:pointer;display:flex;align-items:center;justify-content:center;text-align:center;padding:6px}
+.thumbs button.on{border-color:var(--ac);color:var(--tx)}
+.eyebrow{color:var(--ac);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.12em}
+.hero h1{font-size:clamp(30px,7.5vw,50px);margin:8px 0 10px;font-weight:900}
+.stars{display:flex;align-items:center;gap:8px;color:var(--mut);font-size:14px}
+.stars i{color:var(--ac);font-style:normal;letter-spacing:2px}
+.lead{color:#cfd2d8;margin:14px 0 18px;font-size:16.5px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.pills span{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px}
+.lbl{font-size:13px;color:var(--mut);margin:16px 0 8px;font-weight:600}
+.flavors{display:flex;gap:8px;flex-wrap:wrap}
+.flavors button{border:1px solid var(--line);background:var(--bg2);color:var(--tx);border-radius:12px;padding:10px 14px;font:600 14px Inter;cursor:pointer;display:flex;align-items:center;gap:8px}
+.flavors button i{width:14px;height:14px;border-radius:50%;display:inline-block}
+.flavors button.on{border-color:var(--ac);box-shadow:0 0 0 1px var(--ac) inset}
+.kits{display:grid;gap:10px}
+.kit{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid var(--line);background:var(--bg2);border-radius:16px;padding:14px 16px;cursor:pointer;text-align:left;color:var(--tx);font:inherit}
+.kit.on{border-color:var(--ac);background:linear-gradient(90deg,rgba(242,180,60,.10),rgba(242,180,60,0))}
+.kit .r{width:20px;height:20px;border-radius:50%;border:2px solid var(--line);flex:none}
+.kit.on .r{border:6px solid var(--ac)}
+.kit .t{flex:1}
+.kit .t b{display:block;font-size:15px}
+.kit .t small{color:var(--mut);font-size:12.5px}
+.kit .p{text-align:right;font-family:Archivo;font-weight:800;font-size:18px}
+.kit .p s{display:block;color:var(--mut);font:400 12px Inter}
+.tag{position:absolute;top:-10px;right:14px;background:var(--ac2);color:#fff;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;letter-spacing:.04em}
+.buy{display:block;width:100%;margin-top:18px;border:0;border-radius:16px;padding:18px;font:800 17px Archivo;letter-spacing:.02em;color:#111;background:linear-gradient(90deg,var(--ac),#ffcf6b);cursor:pointer;box-shadow:0 12px 30px rgba(242,180,60,.25)}
+.buy:active{transform:scale(.99)}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px;font-size:12px;color:var(--mut);text-align:center}
+.trust div{background:var(--bg2);border-radius:12px;padding:10px 6px}
+.trust b{display:block;color:var(--tx);font-size:13px}
+/* SECTIONS */
+section.s{padding:56px 0;border-top:1px solid var(--line)}
+section.s h2{font-size:clamp(26px,5.6vw,40px);font-weight:900;margin:6px 0 12px}
+section.s .sub{color:var(--mut);max-width:640px}
+.grid4{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+.ben{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.ben .ic{width:44px;height:44px;border-radius:12px;background:rgba(242,180,60,.12);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.ben .ic svg{width:24px;height:24px;stroke:var(--ac);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ben h3{font-size:17px;margin-bottom:4px}
+.ben p{color:var(--mut);font-size:14px}
+.cmp{margin-top:26px;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.cmp .row{display:grid;grid-template-columns:1.4fr 1fr 1fr;align-items:center;border-top:1px solid var(--line);font-size:14px}
+.cmp .row:first-child{border-top:0;background:var(--bg2);font-weight:700;font-size:13px}
+.cmp .row > div{padding:13px 12px}
+.cmp .row > div:nth-child(2){background:rgba(242,180,60,.08);text-align:center;color:var(--ac);font-weight:700}
+.cmp .row > div:nth-child(3){text-align:center;color:var(--mut)}
+.steps{display:grid;gap:12px;margin-top:26px;counter-reset:st}
+.step{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.step:before{counter-increment:st;content:counter(st);flex:none;width:38px;height:38px;border-radius:50%;background:var(--ac);color:#111;font:900 18px Archivo;display:flex;align-items:center;justify-content:center}
+.step b{display:block;margin-bottom:2px}
+.step p{color:var(--mut);font-size:14px}
+.revs{display:grid;gap:12px;margin-top:26px}
+.rev{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.rev i{color:var(--ac);font-style:normal;letter-spacing:2px}
+.rev p{margin:8px 0 12px;color:#d9dbe0}
+.rev small{color:var(--mut)}
+.note{margin-top:12px;font-size:12.5px;color:var(--mut);border:1px dashed var(--line);border-radius:12px;padding:10px 12px}
+.faq{margin-top:22px;display:grid;gap:10px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.faq summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:10px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";color:var(--ac);font:800 20px Archivo;line-height:1}
+.faq details[open] summary:after{content:"–"}
+.faq p{color:var(--mut);margin-top:10px;font-size:14.5px}
+.guar{display:flex;gap:18px;align-items:center;background:linear-gradient(120deg,#1f1a10,#15181d);border:1px solid #3a3020;border-radius:22px;padding:24px;margin-top:8px}
+.guar .seal{flex:none;width:86px;height:86px;border-radius:50%;border:3px solid var(--ac);display:flex;align-items:center;justify-content:center;text-align:center;font:900 13px/1.1 Archivo;color:var(--ac)}
+.final{text-align:center;padding:64px 0 40px}
+.final h2{font-size:clamp(28px,6vw,46px);font-weight:900}
+.final .buy{max-width:420px;margin:22px auto 0}
+footer{border-top:1px solid var(--line);color:var(--mut);font-size:12.5px;text-align:center;padding:26px 20px 30px}
+/* sticky bar (mobile) */
+.sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(13,15,18,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 14px;display:flex;align-items:center;gap:12px;z-index:20;transform:translateY(110%);transition:transform .25s}
+.sticky.show{transform:none}
+.sticky .sp{flex:1;min-width:0}
+.sticky .sp b{font-family:Archivo;font-size:18px;display:block}
+.sticky .sp small{color:var(--mut);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.sticky button{border:0;border-radius:12px;padding:13px 20px;font:800 15px Archivo;color:#111;background:var(--ac);cursor:pointer}
+.toast{position:fixed;left:50%;top:18px;transform:translate(-50%,-140%);background:#fff;color:#111;border-radius:12px;padding:12px 16px;font-size:14px;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.4);transition:transform .25s;z-index:30;max-width:90vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+@media (min-width:880px){
+  body{padding-bottom:0}
+  .hero{grid-template-columns:1.05fr 1fr;gap:48px;align-items:start;padding-top:20px}
+  .gal{position:sticky;top:20px}
+  .grid4{grid-template-columns:repeat(4,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .revs{grid-template-columns:repeat(3,1fr)}
+  .two{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:start}
+  .sticky{display:none}
+}
+</style>
+</head>
+<body>
+<div class="ribbon">Prévia feita para o pedido da Exx Nutrition · produto, preços e avaliações de exemplo, trocados pelo produto que vocês indicarem</div>
+<div class="topbar"><b>Frete grátis</b> acima de R$ 199 · Envio em até 24 h úteis · Parcele em até 6x sem juros</div>
+<header class="nav"><div class="logo">EXX<span>.</span> NUTRITION</div><small>Atendimento</small></header>
+
+<main class="wrap">
+<div class="hero">
+  <div class="gal">
+    <div class="stage" id="stage">
+      <span class="chip c1">Mais vendido</span>
+      <span class="chip c2">★ 4,9</span>
+      <div class="floor"></div>
+      <svg viewBox="0 0 240 300" aria-label="Pote do produto (ilustração)">
+        <defs>
+          <linearGradient id="body" x1="0" x2="1"><stop offset="0" stop-color="#0b0c0e"/><stop offset=".45" stop-color="#2a2d33"/><stop offset=".6" stop-color="#1a1c20"/><stop offset="1" stop-color="#08090b"/></linearGradient>
+          <linearGradient id="lid" x1="0" x2="1"><stop offset="0" stop-color="#8a6416"/><stop offset=".5" stop-color="#f6c45a"/><stop offset="1" stop-color="#7a5612"/></linearGradient>
+          <linearGradient id="lab" x1="0" x2="1"><stop offset="0" stop-color="#1b1408"/><stop offset=".5" stop-color="#2e2410"/><stop offset="1" stop-color="#1b1408"/></linearGradient>
+        </defs>
+        <rect x="42" y="18" width="156" height="44" rx="10" fill="url(#lid)"/>
+        <rect x="42" y="50" width="156" height="6" fill="rgba(0,0,0,.25)"/>
+        <rect x="30" y="58" width="180" height="230" rx="26" fill="url(#body)"/>
+        <rect x="30" y="104" width="180" height="128" fill="url(#lab)"/>
+        <rect x="30" y="104" width="180" height="3" fill="#f2b43c"/>
+        <rect x="30" y="229" width="180" height="3" fill="#f2b43c"/>
+        <text x="120" y="146" text-anchor="middle" font-family="Archivo,Arial" font-weight="900" font-size="34" fill="#f3f1ec" letter-spacing="2">EXX</text>
+        <text x="120" y="164" text-anchor="middle" font-family="Archivo,Arial" font-weight="700" font-size="10" fill="#f2b43c" letter-spacing="3">NUTRITION</text>
+        <text id="svgName" x="120" y="196" text-anchor="middle" font-family="Archivo,Arial" font-weight="800" font-size="15" fill="#f3f1ec">WHEY ISOLADO</text>
+        <text id="svgFlavor" x="120" y="216" text-anchor="middle" font-family="Inter,Arial" font-size="10" fill="#a3a8b2" letter-spacing="1">BAUNILHA · 900 g</text>
+        <rect x="52" y="64" width="14" height="216" rx="7" fill="rgba(255,255,255,.06)"/>
+      </svg>
+    </div>
+    <div class="thumbs" id="thumbs">
+      <button class="on" data-bg="radial-gradient(120% 90% at 50% 20%,#2c2417 0%,#15130f 55%,#0d0f12 100%)">Produto</button>
+      <button data-bg="radial-gradient(120% 90% at 50% 25%,#1d2a33 0%,#11171c 55%,#0d0f12 100%)">Cenário academia</button>
+      <button data-bg="radial-gradient(120% 90% at 50% 25%,#2d1f1a 0%,#17110f 55%,#0d0f12 100%)">Cenário cozinha</button>
+      <button data-bg="linear-gradient(160deg,#f4efe6,#d9d1c3)">Fundo claro</button>
+    </div>
+  </div>
+
+  <div>
+    <div class="eyebrow">Proteína para o seu treino</div>
+    <h1 id="pName">Whey Protein Isolado</h1>
+    <div class="stars"><i>★★★★★</i> 4,9 · 1.284 avaliações</div>
+    <p class="lead">Proteína de rápida absorção, com sabor que dá vontade de tomar todo dia e dissolve fácil na coqueteleira, sem empelotar.</p>
+    <div class="pills"><span>25 g de proteína por dose</span><span>Baixo em açúcar</span><span>30 doses</span></div>
+
+    <div class="lbl">Sabor</div>
+    <div class="flavors" id="flavors">
+      <button class="on" data-f="BAUNILHA"><i style="background:#f1dfae"></i>Baunilha</button>
+      <button data-f="CHOCOLATE"><i style="background:#6b4329"></i>Chocolate</button>
+      <button data-f="MORANGO"><i style="background:#e7798a"></i>Morango</button>
+      <button data-f="COOKIES"><i style="background:#cfc3b2"></i>Cookies</button>
+    </div>
+
+    <div class="lbl">Escolha o seu kit</div>
+    <div class="kits" id="kits">
+      <button class="kit" data-n="1" data-p="169.90" data-o="189.90"><span class="r"></span><span class="t"><b>1 pote</b><small>30 doses</small></span><span class="p">R$ 169,90<s>R$ 189,90</s></span></button>
+      <button class="kit on" data-n="2" data-p="309.90" data-o="379.80"><span class="tag">MAIS ESCOLHIDO</span><span class="r"></span><span class="t"><b>2 potes</b><small>60 doses · R$ 154,95 cada</small></span><span class="p">R$ 309,90<s>R$ 379,80</s></span></button>
+      <button class="kit" data-n="3" data-p="439.90" data-o="569.70"><span class="r"></span><span class="t"><b>3 potes + coqueteleira</b><small>90 doses · R$ 146,63 cada</small></span><span class="p">R$ 439,90<s>R$ 569,70</s></span></button>
+    </div>
+
+    <button class="buy" id="buy">COMPRAR AGORA · <span id="buyP">R$ 309,90</span></button>
+    <div class="trust"><div><b>Compra segura</b>site protegido</div><div><b>6x sem juros</b>no cartão</div><div><b>7 dias</b>para devolver</div></div>
+  </div>
+</div>
+</main>
+
+<section class="s"><div class="wrap">
+  <div class="eyebrow">Benefícios</div>
+  <h2>Feito para quem treina sério</h2>
+  <p class="sub">Quatro motivos para ele virar parte da sua rotina. Os textos finais saem da ficha técnica do produto que vocês indicarem.</p>
+  <div class="grid4">
+    <div class="ben"><div class="ic"><svg viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></div><h3>Rápida absorção</h3><p>Proteína isolada para o pós-treino.</p></div>
+    <div class="ben"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"/></svg></div><h3>Dissolve fácil</h3><p>Sem grumos, até só com água.</p></div>
+    <div class="ben"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-11a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 6.5-7 11-7 11z"/></svg></div><h3>Sabor de verdade</h3><p>Quatro sabores pensados para o dia a dia.</p></div>
+    <div class="ben"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg></div><h3>Qualidade testada</h3><p>Espaço para o laudo e os selos da marca.</p></div>
+  </div>
+</div></section>
+
+<section class="s"><div class="wrap two">
+  <div>
+    <div class="eyebrow">Diferenciais</div>
+    <h2>Por que a Exx</h2>
+    <p class="sub">Comparação direta, que o cliente entende em 5 segundos no celular.</p>
+  </div>
+  <div class="cmp">
+    <div class="row"><div></div><div>Exx</div><div>Comum</div></div>
+    <div class="row"><div>Proteína por dose</div><div>25 g</div><div>18–20 g</div></div>
+    <div class="row"><div>Dissolve sem grumos</div><div>✓</div><div>—</div></div>
+    <div class="row"><div>Baixo em açúcar</div><div>✓</div><div>—</div></div>
+    <div class="row"><div>Laudo publicado</div><div>✓</div><div>—</div></div>
+  </div>
+</div></section>
+
+<section class="s"><div class="wrap">
+  <div class="eyebrow">Como usar</div>
+  <h2>Três passos, 30 segundos</h2>
+  <div class="steps">
+    <div class="step"><div><b>Coloque 1 dosador</b><p>30 g, que equivalem a 25 g de proteína.</p></div></div>
+    <div class="step"><div><b>Adicione 200 ml</b><p>De água ou leite, gelado de preferência.</p></div></div>
+    <div class="step"><div><b>Agite e tome</b><p>Depois do treino ou quando precisar.</p></div></div>
+  </div>
+</div></section>
+
+<section class="s"><div class="wrap">
+  <div class="eyebrow">Prova social</div>
+  <h2>Quem toma, recomenda</h2>
+  <div class="revs">
+    <div class="rev"><i>★★★★★</i><p>“Melhor sabor baunilha que já tomei. Dissolve na hora.”</p><small>Cliente · compra verificada</small></div>
+    <div class="rev"><i>★★★★★</i><p>“Chegou em dois dias e o pote é lindo. Já pedi o segundo.”</p><small>Cliente · compra verificada</small></div>
+    <div class="rev"><i>★★★★★</i><p>“Não pesa no estômago, tomo depois de todo treino.”</p><small>Cliente · compra verificada</small></div>
+  </div>
+  <div class="note">Na versão final, estes cards puxam avaliações reais da loja (texto, nota e foto do cliente, se houver). Os textos acima são só para mostrar o layout.</div>
+</div></section>
+
+<section class="s"><div class="wrap two">
+  <div>
+    <div class="eyebrow">Dúvidas</div>
+    <h2>Perguntas frequentes</h2>
+    <div class="guar"><div class="seal">7 DIAS<br>GARANTIA</div><p class="sub">Não gostou? Você tem 7 dias para devolver, como manda o Código de Defesa do Consumidor.</p></div>
+  </div>
+  <div class="faq">
+    <details open><summary>Qual a diferença entre whey isolado e concentrado?</summary><p>O isolado passa por mais filtragem, então tem mais proteína por dose e menos lactose e gordura.</p></details>
+    <details><summary>Quantas doses vêm no pote?</summary><p>30 doses de 30 g no pote de 900 g.</p></details>
+    <details><summary>Posso tomar todo dia?</summary><p>Sim, dentro da sua necessidade diária de proteína. Em caso de dúvida, fale com seu nutricionista.</p></details>
+    <details><summary>Qual o prazo de entrega?</summary><p>Enviamos em até 24 h úteis. O prazo aparece no carrinho, com o seu CEP.</p></details>
+  </div>
+</div></section>
+
+<section class="final"><div class="wrap">
+  <div class="eyebrow">Última chamada</div>
+  <h2>Seu próximo treino começa aqui</h2>
+  <p class="sub" style="margin:10px auto 0">Kit de 2 potes com 18% de desconto e frete grátis.</p>
+  <button class="buy" onclick="document.getElementById('buy').click()">QUERO O MEU · <span class="buyP2">R$ 309,90</span></button>
+</div></section>
+
+<footer>EXX NUTRITION · prévia de layout para avaliação · ilustração do pote e números de exemplo</footer>
+
+<div class="sticky" id="sticky"><div class="sp"><b id="stP">R$ 309,90</b><small id="stT">2 potes · Baunilha</small></div><button onclick="document.getElementById('buy').click()">Comprar</button></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const brl=v=>'R$ '+v.toFixed(2).replace('.',',');
+let kit=$('.kit.on'),flavor='BAUNILHA';
+function upd(){const p=+kit.dataset.p,n=+kit.dataset.n;$('#buyP').textContent=brl(p);$('.buyP2').textContent=brl(p);$('#stP').textContent=brl(p);
+$('#stT').textContent=n+(n>1?' potes':' pote')+' · '+flavor.charAt(0)+flavor.slice(1).toLowerCase();$('#svgFlavor').textContent=flavor+' · 900 g';}
+$$('.kit').forEach(b=>b.onclick=()=>{$$('.kit').forEach(x=>x.classList.remove('on'));b.classList.add('on');kit=b;upd();});
+$$('#flavors button').forEach(b=>b.onclick=()=>{$$('#flavors button').forEach(x=>x.classList.remove('on'));b.classList.add('on');flavor=b.dataset.f;upd();});
+$$('#thumbs button').forEach(b=>b.onclick=()=>{$$('#thumbs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');$('#stage').style.background=b.dataset.bg;});
+$('#buy').onclick=()=>{const t=$('#toast');t.textContent='Na loja, este botão leva ao carrinho com: '+$('#stT').textContent+' · '+$('#stP').textContent;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2600);};
+const io=new IntersectionObserver(e=>$('#sticky').classList.toggle('show',!e[0].isIntersecting&&e[0].boundingClientRect.top<0));io.observe($('#buy'));
+upd();
+</script>
+</body>
+</html>
