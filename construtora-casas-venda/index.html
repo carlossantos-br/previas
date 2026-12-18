@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sua Construtora · Casas novas à venda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--tinta:#1d2420;--papel:#f6f3ee;--areia:#e9e2d6;--tijolo:#b5532f;--verde:#2f5d4a;--cinza:#6b6f6a;--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--tinta);background:var(--papel);line-height:1.55;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.1;letter-spacing:-.01em}
+.faixa{background:var(--tinta);color:#e9e2d6;font-size:13px;text-align:center;padding:8px 12px}
+header{position:sticky;top:0;z-index:10;background:rgba(246,243,238,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--areia)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Archivo;font-weight:800;font-size:19px;text-decoration:none}
+.logo i{width:34px;height:34px;border-radius:8px;background:var(--tijolo);display:grid;place-items:center}
+.logo i svg{width:20px;height:20px}
+.nav ul{display:flex;gap:26px;list-style:none;font-size:15px}
+.nav ul a{text-decoration:none;color:var(--cinza)}
+.nav ul a:hover{color:var(--tinta)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--verde);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:12px 20px;border-radius:999px;border:0;cursor:pointer;white-space:nowrap}
+.btn:hover{filter:brightness(1.1)}
+.btn.claro{background:transparent;color:var(--tinta);border:1.5px solid var(--tinta)}
+.btn svg{width:18px;height:18px}
+.hero{padding:56px 0 40px}
+.hero-g{display:grid;grid-template-columns:1.05fr 1fr;gap:44px;align-items:center}
+.selo{display:inline-block;font-size:13px;font-weight:600;color:var(--tijolo);background:#f3dfd3;padding:6px 12px;border-radius:999px;margin-bottom:18px}
+.hero h1{font-size:clamp(34px,5vw,56px);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--tijolo)}
+.hero p{font-size:18px;color:var(--cinza);margin:18px 0 26px;max-width:520px}
+.acoes{display:flex;gap:12px;flex-wrap:wrap}
+.numeros{display:flex;gap:28px;margin-top:34px;flex-wrap:wrap}
+.numeros b{display:block;font-family:Archivo;font-size:26px}
+.numeros span{font-size:13px;color:var(--cinza)}
+.foto-hero{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/4.2;background:var(--areia)}
+.foto-hero img{width:100%;height:100%;object-fit:cover}
+.etiqueta{position:absolute;left:16px;bottom:16px;right:16px;background:#fff;border-radius:12px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px;box-shadow:0 8px 24px rgba(0,0,0,.12)}
+.etiqueta small{display:block;color:var(--cinza);font-size:12px}
+.etiqueta strong{font-family:Archivo;font-size:16px}
+.etiqueta .st{font-size:12px;font-weight:600;color:var(--verde);background:#dfeae4;padding:5px 10px;border-radius:999px;white-space:nowrap}
+section{padding:72px 0}
+.tit{max-width:640px;margin-bottom:36px}
+.tit small{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--tijolo)}
+.tit h2{font-size:clamp(28px,3.6vw,40px);margin:8px 0 10px}
+.tit p{color:var(--cinza);font-size:17px}
+.filtros{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.filtros button{font:inherit;font-size:14px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--areia);background:#fff;cursor:pointer}
+.filtros button.on{background:var(--tinta);color:#fff;border-color:var(--tinta)}
+.casas{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.casa{background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid var(--areia);display:flex;flex-direction:column}
+.casa .img{position:relative;aspect-ratio:4/3;background:var(--areia)}
+.casa .img img{width:100%;height:100%;object-fit:cover}
+.casa .img span{position:absolute;top:12px;left:12px;font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px;background:#fff}
+.casa .img span.pronta{color:var(--verde)}
+.casa .img span.obra{color:var(--tijolo)}
+.casa .img span.lanc{color:#1d4f91}
+.casa .c{padding:18px;display:flex;flex-direction:column;gap:12px;flex:1}
+.casa h3{font-size:20px}
+.casa .local{font-size:14px;color:var(--cinza)}
+.fichas{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}
+.fichas div{display:flex;align-items:center;gap:6px}
+.fichas svg{width:17px;height:17px;color:var(--cinza)}
+.casa .rod{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:12px;border-top:1px solid var(--areia)}
+.casa .preco small{display:block;font-size:12px;color:var(--cinza)}
+.casa .preco b{font-family:Archivo;font-size:18px}
+.casa .btn{padding:10px 14px;font-size:14px}
+.areia{background:var(--areia)}
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:p}
+.passo{background:var(--papel);border-radius:var(--r);padding:22px}
+.passo::before{counter-increment:p;content:"0" counter(p);font-family:Archivo;font-weight:800;font-size:28px;color:var(--tijolo)}
+.passo h3{font-size:18px;margin:10px 0 6px}
+.passo p{font-size:15px;color:var(--cinza)}
+.obra-g{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.linha{list-style:none;position:relative;padding-left:28px}
+.linha::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--areia)}
+.linha li{position:relative;padding:0 0 20px}
+.linha li::before{content:"";position:absolute;left:-26px;top:5px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--areia)}
+.linha li.ok::before{background:var(--verde);border-color:var(--verde)}
+.linha li.agora::before{background:var(--tijolo);border-color:var(--tijolo)}
+.linha b{display:block}
+.linha span{font-size:14px;color:var(--cinza)}
+.fotos-obra{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fotos-obra img{border-radius:12px;aspect-ratio:1;object-fit:cover;width:100%;background:var(--areia)}
+.fotos-obra img:first-child{grid-column:span 2;aspect-ratio:16/9}
+.sobre-g{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:#fff;border-radius:var(--r);padding:24px;border:1px solid var(--areia)}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p{color:var(--cinza);font-size:15px}
+details{background:#fff;border:1px solid var(--areia);border-radius:12px;padding:16px 20px;margin-bottom:10px}
+summary{font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";font-size:20px;line-height:1;color:var(--tijolo)}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--cinza);font-size:15px}
+.contato{background:var(--verde);color:#fff;border-radius:22px;padding:44px;display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.contato h2{font-size:clamp(26px,3.4vw,38px)}
+.contato p{opacity:.85;margin-top:10px}
+form{display:grid;gap:12px}
+form input,form select,form textarea{width:100%;font:inherit;font-size:15px;padding:12px 14px;border-radius:10px;border:0;background:#fff;color:var(--tinta)}
+form textarea{min-height:90px;resize:vertical}
+form .btn{background:var(--tijolo);justify-content:center}
+footer{padding:36px 0;font-size:14px;color:var(--cinza)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.zap{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.2);z-index:20}
+.zap svg{width:28px;height:28px;color:#fff}
+@media(max-width:900px){
+ .nav ul{display:none}
+ .hero-g,.obra-g,.contato,.sobre-g{grid-template-columns:1fr}
+ .casas{grid-template-columns:1fr 1fr}
+ .passos{grid-template-columns:1fr 1fr}
+ .foto-hero{aspect-ratio:4/3}
+}
+@media(max-width:600px){
+ .nav .btn{padding:10px 14px;font-size:14px}
+ .nav .btn .t{display:none}
+ .casas,.passos{grid-template-columns:1fr}
+ section{padding:52px 0}
+ .hero{padding:34px 0 24px}
+ .contato{padding:28px 20px}
+ .numeros{gap:20px}
+}
+</style>
+</head>
+<body>
+<div class="faixa">Prévia feita para o seu projeto no 99Freelas · nome, logo, fotos e preços reais entram na versão final</div>
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#"><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M6 10v10h12V10"/><path d="M10 20v-5h4v5"/></svg></i>Sua Construtora</a>
+  <ul><li><a href="#casas">Casas à venda</a></li><li><a href="#comprar">Como comprar</a></li><li><a href="#obra">Obras</a></li><li><a href="#duvidas">Dúvidas</a></li></ul>
+  <a class="btn" href="#contato"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg><span class="t">Falar no WhatsApp</span></a>
+ </div>
+</header>
+
+<section class="hero">
+ <div class="wrap hero-g">
+  <div>
+   <span class="selo">Casas novas, direto da construtora</span>
+   <h1>A sua casa nova, <em>pronta pra morar</em> ou acompanhando a obra.</h1>
+   <p>Construímos casas para vender, do terreno à entrega das chaves. Sem intermediário: você fala com quem constrói, visita a obra e sabe em que etapa ela está.</p>
+   <div class="acoes"><a class="btn" href="#casas">Ver casas à venda</a><a class="btn claro" href="#contato">Agendar uma visita</a></div>
+   <div class="numeros"><div><b>3</b><span>casas disponíveis</span></div><div><b>100%</b><span>obra própria</span></div><div><b>1 contato</b><span>do início às chaves</span></div></div>
+  </div>
+  <div class="foto-hero">
+   <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1100&q=70&auto=format&fit=crop" alt="Fachada de casa nova">
+   <div class="etiqueta"><div><small>Destaque</small><strong>Casa Jardim · 3 quartos</strong></div><span class="st">Pronta pra morar</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="casas" style="padding-top:30px">
+ <div class="wrap">
+  <div class="tit"><small>Casas à venda</small><h2>Escolha a sua e fale com a gente</h2><p>Cada casa tem a ficha completa. O botão já abre o WhatsApp com o nome da casa na mensagem.</p></div>
+  <div class="filtros"><button class="on" data-f="todas">Todas</button><button data-f="pronta">Prontas</button><button data-f="obra">Em obra</button><button data-f="lanc">Lançamento</button></div>
+  <div class="casas" id="lista"></div>
+ </div>
+</section>
+
+<section id="comprar" class="areia">
+ <div class="wrap">
+  <div class="tit"><small>Como comprar</small><h2>Quatro passos até as chaves</h2><p>Sem burocracia escondida: você sabe o que vem a seguir em cada etapa.</p></div>
+  <div class="passos">
+   <div class="passo"><h3>Visita</h3><p>Você conhece a casa (ou a obra) pessoalmente, no dia e horário que preferir.</p></div>
+   <div class="passo"><h3>Proposta</h3><p>Conversamos sobre valor, entrada e forma de pagamento, à vista ou financiado.</p></div>
+   <div class="passo"><h3>Documentação</h3><p>Ajudamos a separar os documentos e acompanhamos o processo com o banco ou o cartório.</p></div>
+   <div class="passo"><h3>Chaves</h3><p>Vistoria final junto com você e entrega da casa pronta pra mudança.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="obra">
+ <div class="wrap obra-g">
+  <div>
+   <div class="tit"><small>Acompanhe a obra</small><h2>Comprou na planta? Você vê cada etapa.</h2><p>Mandamos fotos a cada fase, e a obra fica aberta para visita com agendamento.</p></div>
+   <ul class="linha">
+    <li class="ok"><b>Fundação</b><span>Terreno preparado e base concluída</span></li>
+    <li class="ok"><b>Estrutura e alvenaria</b><span>Paredes, lajes e telhado</span></li>
+    <li class="agora"><b>Instalações</b><span>Elétrica e hidráulica · etapa atual da Casa Ipê</span></li>
+    <li><b>Acabamento</b><span>Piso, revestimento, pintura e louças</span></li>
+    <li><b>Entrega</b><span>Vistoria com o comprador e chaves</span></li>
+   </ul>
+  </div>
+  <div class="fotos-obra">
+   <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1000&q=70&auto=format&fit=crop" alt="Obra em andamento">
+   <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&q=70&auto=format&fit=crop" alt="Estrutura da obra">
+   <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=70&auto=format&fit=crop" alt="Casa concluída">
+  </div>
+ </div>
+</section>
+
+<section class="areia">
+ <div class="wrap">
+  <div class="tit"><small>Quem constrói</small><h2>Uma construtora pequena, que cuida de perto</h2><p>Aqui vai a história da empresa em poucas linhas: desde quando constrói, em que região e quantas casas já entregou.</p></div>
+  <div class="sobre-g">
+   <div class="card"><h3>Obra própria</h3><p>Construímos as casas que vendemos. Quem fala com você é quem acompanha a obra todos os dias.</p></div>
+   <div class="card"><h3>Visita quando quiser</h3><p>Casa pronta ou em obra: é só agendar pelo WhatsApp que a gente te recebe no local.</p></div>
+   <div class="card"><h3>Ficha clara</h3><p>Metragem, quartos, vagas e acabamento descritos em cada casa, sem letra miúda.</p></div>
+   <div class="card"><h3>Pós-entrega</h3><p>Depois das chaves, um canal direto para qualquer ajuste que a casa precisar.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="duvidas">
+ <div class="wrap">
+  <div class="tit"><small>Dúvidas</small><h2>Perguntas frequentes</h2></div>
+  <details><summary>Dá para financiar a casa?</summary><p>As formas de pagamento aceitas (à vista, financiamento bancário, entrada parcelada) ficam descritas aqui conforme o que a construtora trabalha.</p></details>
+  <details><summary>Posso visitar antes de fechar?</summary><p>Sim. Agende pelo WhatsApp ou pelo formulário e escolha o melhor dia.</p></details>
+  <details><summary>Dá para mudar algo no acabamento?</summary><p>Nas casas em obra ou em lançamento, alguns itens de acabamento podem ser escolhidos, dependendo da etapa.</p></details>
+  <details><summary>Onde ficam as casas?</summary><p>Cada casa mostra o bairro na ficha. O endereço exato é passado no agendamento da visita.</p></details>
+ </div>
+</section>
+
+<section id="contato" style="padding-top:20px">
+ <div class="wrap">
+  <div class="contato">
+   <div><h2>Quer conhecer uma das casas?</h2><p>Mande uma mensagem pelo WhatsApp ou preencha o formulário. A gente responde e marca a visita.</p></div>
+   <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Recebido! Já já entramos em contato.'">
+    <input required placeholder="Seu nome">
+    <input required placeholder="WhatsApp" inputmode="tel">
+    <select id="sel"><option>Tenho interesse em: qualquer casa</option></select>
+    <textarea placeholder="Mensagem (opcional)"></textarea>
+    <button class="btn" type="submit">Quero agendar a visita</button>
+   </form>
+  </div>
+ </div>
+</section>
+
+<footer><div class="wrap"><span>Sua Construtora · Casas novas à venda</span><span>Cidade / região de atuação · CNPJ</span></div></footer>
+<a class="zap" href="https://wa.me/?text=Ol%C3%A1!%20Vi%20o%20site%20e%20quero%20saber%20das%20casas%20%C3%A0%20venda." aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+
+<script>
+// Para trocar as casas, edite só esta lista.
+const CASAS=[
+ {nome:"Casa Jardim",bairro:"Bairro Jardim (exemplo)",status:"pronta",quartos:3,suites:1,area:110,vagas:2,preco:"Consulte",img:"photo-1570129477492-45c003edd2be"},
+ {nome:"Casa Ipê",bairro:"Bairro Centro (exemplo)",status:"obra",quartos:2,suites:1,area:78,vagas:1,preco:"Consulte",img:"photo-1564013799919-ab600027ffc6"},
+ {nome:"Casa Aroeira",bairro:"Bairro Novo (exemplo)",status:"lanc",quartos:3,suites:1,area:125,vagas:2,preco:"Consulte",img:"photo-1600596542815-ffad4c1539a9"}
+];
+const ROT={pronta:"Pronta pra morar",obra:"Em obra",lanc:"Lançamento"};
+const ic={q:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6M3 18h18M7 10V7a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v3"/></svg>',
+a:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="1"/><path d="M4 9h16M9 4v16"/></svg>',
+v:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 16V11l2-5h10l2 5v5M5 16h14M7 16v2M17 16v2"/></svg>'};
+function zap(c){return "https://wa.me/?text="+encodeURIComponent("Olá! Tenho interesse na "+c.nome+" ("+ROT[c.status]+"). Pode me passar mais detalhes?")}
+function desenha(f){
+ document.getElementById('lista').innerHTML=CASAS.filter(c=>f==="todas"||c.status===f).map(c=>`
+ <article class="casa"><div class="img"><img loading="lazy" src="https://images.unsplash.com/${c.img}?w=800&q=70&auto=format&fit=crop" alt="${c.nome}"><span class="${c.status}">${ROT[c.status]}</span></div>
+ <div class="c"><div><h3>${c.nome}</h3><div class="local">${c.bairro}</div></div>
+ <div class="fichas"><div>${ic.q}${c.quartos} quartos${c.suites?" ("+c.suites+" suíte)":""}</div><div>${ic.a}${c.area} m²</div><div>${ic.v}${c.vagas} vaga${c.vagas>1?"s":""}</div></div>
+ <div class="rod"><div class="preco"><small>Valor</small><b>${c.preco}</b></div><a class="btn" href="${zap(c)}">Tenho interesse</a></div></div></article>`).join('');
+}
+document.querySelectorAll('.filtros button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filtros button').forEach(x=>x.classList.remove('on'));b.classList.add('on');desenha(b.dataset.f)});
+desenha("todas");
+document.getElementById('sel').innerHTML+=CASAS.map(c=>`<option>Tenho interesse em: ${c.nome}</option>`).join('');
+</script>
+</body>
+</html>
